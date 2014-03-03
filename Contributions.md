@@ -1,3 +1,4 @@
+* Suggested `nationalMode` option - [asiminiceanu](https://github.com/asiminiceanu)
 * Suggested `getSelectedCountryData` public method - [jdw814](https://github.com/jdw814)
 * Coded `dialCodeDelimiter` option - [jackwanders](https://github.com/jackwanders)
 * Coded AMD support, and other bug fixes - [idris](https://github.com/idris)
