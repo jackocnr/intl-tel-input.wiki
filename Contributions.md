@@ -1,6 +1,7 @@
 * Suggested support for countries with multiple dial codes - [pierre-vigier](https://github.com/pierre-vigier)
 * Suggested `destroy` public method - [andriijas](https://github.com/andriijas)
 * Suggested type-to-search in dropdown - [Theo](http://www.theoohene.com)
+* Suggested `responsiveDropdown` option - [Muhammad Saleh](https://github.com/muhammad-saleh)
 * Suggested `nationalMode` option - [asiminiceanu](https://github.com/asiminiceanu)
 * Suggested `getSelectedCountryData` public method - [jdw814](https://github.com/jdw814)
 * [Deprecated] Coded `dialCodeDelimiter` option - [jackwanders](https://github.com/jackwanders)
