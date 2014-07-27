@@ -1,11 +1,16 @@
+* Suggested support for countries with multiple dial codes - [pierre-vigier](https://github.com/pierre-vigier)
+* Suggested `destroy` public method - [andriijas](https://github.com/andriijas)
+* Suggested type-to-search in dropdown - [Theo](http://www.theoohene.com)
 * Suggested `nationalMode` option - [asiminiceanu](https://github.com/asiminiceanu)
 * Suggested `getSelectedCountryData` public method - [jdw814](https://github.com/jdw814)
-* Coded `dialCodeDelimiter` option - [jackwanders](https://github.com/jackwanders)
+* [Deprecated] Coded `dialCodeDelimiter` option - [jackwanders](https://github.com/jackwanders)
 * Coded AMD support, and other bug fixes - [idris](https://github.com/idris)
+* Suggested handling disabled inputs - [rie2nbobon](https://github.com/rie2nbobon)
 * Coded `defaultCountry` option - [dcoste](https://github.com/dcoste)
 * Inspired [Lookup user's country](http://jackocnr.com/lib/intl-tel-input/examples/gen/default-country-ip.html) example - [dcoste](https://github.com/dcoste)
-* Fixed issue with IE8 - [mimo84](https://github.com/mimo84)
 * Initial code for `autoHideDialCode` option, code for `setNumber` public method, code refactoring and bug fixes - [dcoste](https://github.com/dcoste)
 * Suggested `getCountryData` and `setCountryData` static methods (and inspired localised country names) - [wchristian](https://github.com/wchristian)
 * Initial code for `onlyCountries` option - [corroded](https://github.com/corroded)
 * Suggested `selectCountry` public method - [zofrex](https://github.com/zofrex)
+
+And thanks to all the other people who have reported/fixed bugs!
