@@ -1,3 +1,5 @@
+* Suggested `getNumberType` public method - [Albert van 't Hart](https://github.com/avthart)
+* Implemented the initial code to support to `maxlength` attribute and suggested `getCleanNumber` public method - [T. Adam Price](https://github.com/tadarice)
 * Suggested support for countries with multiple dial codes - [pierre-vigier](https://github.com/pierre-vigier)
 * Suggested `destroy` public method - [Andreas Cederström](https://github.com/andriijas)
 * Suggested full type-to-search in dropdown - [Theo Ohene](http://www.theoohene.com)
