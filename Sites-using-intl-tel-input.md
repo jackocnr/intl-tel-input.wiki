@@ -11,7 +11,6 @@
   * autoFormat disabled
 
 #### Older versions
-* [MaxCDN](https://www.maxcdn.com/enterprise-pricing/#freetrial)
 * [Azorly](http://www.azorly.com/en/dashboard/profile)
   * Plugin appears on edit profile page - requires signup
 * [Eyewitness.io](https://eyewitness.io/)
