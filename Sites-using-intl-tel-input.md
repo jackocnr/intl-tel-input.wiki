@@ -1,5 +1,3 @@
-# Sites using intl-tel-input
-
 ## Version 3+
 * [soldsie](http://new.soldsie.com/soldsie-get-started/)
 * [incrediblue](https://www.incrediblue.com/en/dashboard/profile) (on edit profile page - requires signup) - reacts to invalidkey event!
