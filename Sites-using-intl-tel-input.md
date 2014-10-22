@@ -1,17 +1,22 @@
-#### Version 3+
-* [soldsie](http://new.soldsie.com/soldsie-get-started/)
-  * Great example
+### Public
+**Version 3+**  
 * [LinkTexting](https://www.linktexting.com)
+  * Initialisation options: `nationalMode` and `autoFormat`, as well as `defaultCountry: "auto"` to get the user's country
+  * Methods: calls `isValidNumber` on submit, and uses `getNumberType` to ensure it's a mobile number
+* [soldsie](http://new.soldsie.com/soldsie-get-started/)
   * Another great example
-* [incrediblue](https://www.incrediblue.com/en/dashboard/profile)
-  * Plugin appears on edit profile page - requires signup
-  * Reacts to invalidkey event!
-* [Mitoo](http://mitoo.co)
-  * Plugin appears on edit profile popup - requires signup
-  * Uses nationalMode - note the automatic placeholders for each country
 
-#### Older versions
+### Requires signup
+**Version 3+**  
+* [incrediblue](https://www.incrediblue.com/en/dashboard/profile)
+  * Plugin appears on edit profile page
+  * Reacts to `invalidkey` event!
+* [Mitoo](http://mitoo.co)
+  * Plugin appears on edit profile popup
+  * Uses `nationalMode` - note the automatic placeholders for each country
+
+**Older versions**  
 * [Azorly](http://www.azorly.com/en/dashboard/profile)
-  * Plugin appears on edit profile page - requires signup
+  * Plugin appears on edit profile page
 * [Eyewitness.io](https://eyewitness.io/)
-  * Plugin appears on edit alert group page - requires signup
+  * Plugin appears on edit alert group page
