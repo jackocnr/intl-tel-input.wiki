@@ -21,7 +21,8 @@ Return a boolean for if the given number is valid.
 
 
 ## Enums
-See the [build file](https://github.com/Bluefieldscom/intl-tel-input/blob/master/lib/libphonenumber/src/utils.js) for more info.  
+See the [build file](https://github.com/Bluefieldscom/intl-tel-input/blob/master/lib/libphonenumber/src/utils.js) for more info - the enums are towards the end.  
+
 **numberFormat**  
 e.g. INTERNATIONAL, NATIONAL
 
