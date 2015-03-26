@@ -20,3 +20,5 @@
   * Plugin appears on edit profile page
 * [Eyewitness.io](https://eyewitness.io/)
   * Plugin appears on edit alert group page
+* [Team on the Run](https://teamontherun.com/)
+  * Plugin appears on signup, login and adminsitration interface
