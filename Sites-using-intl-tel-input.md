@@ -14,11 +14,11 @@
 * [Mitoo](http://mitoo.co)
   * Plugin appears on edit profile popup
   * Uses `nationalMode` - note the automatic placeholders for each country
+* [Team on the Run](https://teamontherun.com/)
+  * Plugin appears on signup, login and adminsitration interface
 
 **Older versions**  
 * [Azorly](http://www.azorly.com/en/dashboard/profile)
   * Plugin appears on edit profile page
 * [Eyewitness.io](https://eyewitness.io/)
   * Plugin appears on edit alert group page
-* [Team on the Run](https://teamontherun.com/)
-  * Plugin appears on signup, login and adminsitration interface
