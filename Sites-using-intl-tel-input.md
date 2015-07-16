@@ -5,6 +5,8 @@
   * Methods: calls `isValidNumber` on submit, and uses `getNumberType` to ensure it's a mobile number
 * [soldsie](http://new.soldsie.com/soldsie-get-started/)
   * Another great example
+* [Bitrefill](https://www.bitrefill.com/)
+  * Uses right on the front page. Uses nationalMode and ipinfo for country lookup.
 
 ### Requires signup
 **Version 3+**  
