@@ -7,11 +7,14 @@
   * Another great example
 * [Bitrefill](https://www.bitrefill.com/)
   * Uses right on the front page. Uses nationalMode and ipinfo for country lookup.
+* [incrediblue](https://www.incrediblue.com)
+  * Plugin appears on [yacht profile](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398?ends_at=2015-09-26&starts_at=2015-09-19) page (Ask a question modal)
+  * Reacts to `invalidkey` event!
 
 ### Requires signup
 **Version 3+**  
-* [incrediblue](https://www.incrediblue.com/en/dashboard/profile)
-  * Plugin appears on edit profile page
+* [incrediblue](https://www.incrediblue.com)
+  * Plugin appears on [edit profile](https://www.incrediblue.com/dashboard/profile) page and [booking confirmation](https://www.incrediblue.com/booking) page
   * Reacts to `invalidkey` event!
 * [Mitoo](http://mitoo.co)
   * Plugin appears on edit profile popup
