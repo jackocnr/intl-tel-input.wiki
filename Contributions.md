@@ -16,4 +16,6 @@
 * Initial code for `onlyCountries` option - [Eumir Gaspar](https://github.com/corroded)
 * Suggested `selectCountry` public method - [James Sanderson](https://github.com/zofrex)
 
+Special thanks to [Léo Galley](https://github.com/kirkas) for all of his great help figuring out problems, finding great CSS and JavaScript solutions, and general advice and support.
+
 And thanks to all the other people who have reported/fixed bugs!
