@@ -1,3 +1,5 @@
+Here is a list of integrations I have found. I am not affiliated with any of these, so use at your own risk.
+
 ### Wordpress
 - [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/)
 
