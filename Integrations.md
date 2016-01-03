@@ -1,0 +1,23 @@
+### Wordpress
+- [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/)
+
+### React
+- [react-intl-tel-input](https://github.com/patw0929/react-intl-tel-input)
+- [react-telephone-input](https://github.com/mukeshsoni/react-telephone-input)
+
+### Angular
+- [international-phone-number](https://github.com/mareczek/international-phone-number)
+- [ng-intl-tel-input](https://github.com/hodgepodgers/ng-intl-tel-input)
+
+### Ember
+- [ember-intl-tel-input](https://github.com/justin-lau/ember-intl-tel-input)
+
+### Meteor
+- [meteor-intl-tel-input](https://github.com/ctjp/meteor-intl-tel-input)
+- [AutoForm International Telephone Input](https://github.com/ctjp/autoform-intl-tel-input)
+
+### Yii
+- [Yii 1.1: intl-phone-input](http://www.yiiframework.com/extension/intl-phone-input)
+
+### Rails
+- [intl-tel-input-rails](https://github.com/ispyropoulos/intl-tel-input-rails)
