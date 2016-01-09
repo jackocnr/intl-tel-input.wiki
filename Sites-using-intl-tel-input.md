@@ -1,8 +1,8 @@
 **Version 6+** 
 - [Triplebyte](https://triplebyte.com) 
   - Plugin appears on edit profile page (requires login)
-- [incrediblue](https://www.incrediblue.com)
-  - Plugin appears on [yacht profile](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398?ends_at=2015-09-26&starts_at=2015-09-19) page (Ask a question modal)
+- [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
+  - Plugin appears when you click "Got a question?"
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
