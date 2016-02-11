@@ -9,7 +9,8 @@ Here is a list of integrations I have found. I am not affiliated with any of the
 
 ### Angular
 - [international-phone-number](https://github.com/mareczek/international-phone-number)
-- [ng-intl-tel-input](https://github.com/hodgepodgers/ng-intl-tel-input)
+- [ng-intl-tel-input](https://github.com/hodgepodgers/ng-intl-tel-input) by hodgepodgers
+- [ng-intl-tel-input](https://github.com/betsol/ng-intl-tel-input) by Betsol Group
 
 ### Ember
 - [ember-intl-tel-input](https://github.com/justin-lau/ember-intl-tel-input)
