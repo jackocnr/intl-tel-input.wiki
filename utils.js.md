@@ -3,11 +3,8 @@ utils.js (found in lib/libphonenumber/build/) is a custom build of Google's [lib
 ## Methods
 Note: `countryCode` is optional (you can pass `null`) if `number` is a full international number.
 
-**formatNumber(number, countryCode)**  
-Uses the AsYouTypeFormatter to apply formatting to incomplete numbers.
-
-**formatNumberByType(number, countryCode, format)**  
-Format the given (valid) number according to the given format (a `numberFormat` enum)
+**formatNumberBy(number, countryCode, format)**  
+Format the given number according to the given format (a `numberFormat` enum)
 
 **getExampleNumber(countryCode, isNational, format)**  
 Get an example number for the given country. `isNational` is a bool, format is a `numberFormat` enum.
