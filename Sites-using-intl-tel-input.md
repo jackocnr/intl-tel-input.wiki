@@ -1,4 +1,6 @@
 **Version 6+** 
+- [AngelList](https://angel.co/jobs)
+  - Plugin appears on the /jobs page when you're logged in (but only the first few times you view that page)
 - [Triplebyte](https://triplebyte.com) 
   - Plugin appears on edit profile page (requires login)
 - [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
