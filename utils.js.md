@@ -1,4 +1,4 @@
-utils.js (found in lib/libphonenumber/build/) is a custom build of Google's [libphonenumber](https://github.com/googlei18n/libphonenumber) library. It provides the following methods/enums, all namespaced under the global `intlTelInputUtils`, which are used by the plugin, but can also be used directly by you if needed.
+utils.js (found in build/js/) is a custom build of Google's [libphonenumber](https://github.com/googlei18n/libphonenumber) library. It provides the following methods/enums, all namespaced under the global `intlTelInputUtils`, which are used by the plugin, but can also be used directly by you if needed.
 
 ## Methods
 Note: `countryCode` is optional (you can pass `null`) if `number` is a full international number.
@@ -20,7 +20,7 @@ Return a boolean for if the given number is valid.
 
 
 ## Enums
-See the [build file](https://github.com/jackocnr/intl-tel-input/blob/master/build/js/utils.js) for more info - the enums are towards the end.  
+See the [source file](https://github.com/jackocnr/intl-tel-input/blob/master/src/js/utils.js) for more info - the enums are towards the end.  
 
 **numberFormat**  
 e.g. `INTERNATIONAL`, `NATIONAL`
