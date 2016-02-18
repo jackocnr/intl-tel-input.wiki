@@ -3,11 +3,11 @@
 * Sep 03, 2015 - Coded `customPlaceholder` option - [Ruhley](https://github.com/ruhley)
 * Jan 30, 2015 - Coded `autoPlaceholder` option - [Alexey](https://github.com/daztmb)
 * Feb 21, 2015 - Coded support for retina flag icons - [Patrick Wang](https://github.com/patw0929)
-* Sponsored `allowExtensions` option [now removed] - Steve Lopez
-* Suggested `getNumberType` public method - [Albert van 't Hart](https://github.com/avthart)
-* Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method - [T. Adam Price](https://github.com/tadarice)
-* Suggested support for countries with multiple dial codes - [pierre-vigier](https://github.com/pierre-vigier)
-* Suggested `destroy` public method - [Andreas Cederström](https://github.com/andriijas)
+* Feb 02, 2015 - Sponsored `allowExtensions` option [now removed] - Steve Lopez
+* Aug 22, 2014 - Suggested `getNumberType` public method - [Albert van 't Hart](https://github.com/avthart)
+* Sep 21, 2014 - Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method - [T. Adam Price](https://github.com/tadarice)
+* Jul 23, 2014 - Suggested support for countries with multiple dial codes - [pierre-vigier](https://github.com/pierre-vigier)
+* Apr 8, 2014 - Suggested `destroy` public method - [Andreas Cederström](https://github.com/andriijas)
 * Suggested full type-to-search in dropdown - [Theo Ohene](http://www.theoohene.com)
 * Suggested `responsiveDropdown` option [now removed] - [Muhammad Saleh](https://github.com/muhammad-saleh)
 * Suggested `nationalMode` option - [Adrian Siminiceanu](https://github.com/asiminiceanu)
