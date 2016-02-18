@@ -1,4 +1,8 @@
-* Coded support for retina flag icons - [Patrick Wang](https://github.com/patw0929)
+* Oct 15, 2015 - Coded `excludeCountries` and `dropdownContainer` options - [Casey Holzer](https://github.com/caseyjhol)
+* Sep 14, 2015 - Added CommonJS support - [Callum Macrae](https://github.com/callumacrae)
+* Sep 03, 2015 - Coded `customPlaceholder` option - [Ruhley](https://github.com/ruhley)
+* Jan 30, 2015 - Coded `autoPlaceholder` option - [Alexey](https://github.com/daztmb)
+* Feb 21, 2015 - Coded support for retina flag icons - [Patrick Wang](https://github.com/patw0929)
 * Sponsored `allowExtensions` option [now removed] - Steve Lopez
 * Suggested `getNumberType` public method - [Albert van 't Hart](https://github.com/avthart)
 * Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method - [T. Adam Price](https://github.com/tadarice)
