@@ -1,18 +1,18 @@
 * Coded support for retina flag icons - [Patrick Wang](https://github.com/patw0929)
-* Sponsored `allowExtensions` options - Steve Lopez
+* Sponsored `allowExtensions` option [now removed] - Steve Lopez
 * Suggested `getNumberType` public method - [Albert van 't Hart](https://github.com/avthart)
 * Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method - [T. Adam Price](https://github.com/tadarice)
 * Suggested support for countries with multiple dial codes - [pierre-vigier](https://github.com/pierre-vigier)
 * Suggested `destroy` public method - [Andreas Cederström](https://github.com/andriijas)
 * Suggested full type-to-search in dropdown - [Theo Ohene](http://www.theoohene.com)
-* [Deprecated] Suggested `responsiveDropdown` option - [Muhammad Saleh](https://github.com/muhammad-saleh)
+* Suggested `responsiveDropdown` option [now removed] - [Muhammad Saleh](https://github.com/muhammad-saleh)
 * Suggested `nationalMode` option - [Adrian Siminiceanu](https://github.com/asiminiceanu)
 * Suggested `getSelectedCountryData` public method - [Julie Williams](https://github.com/jdw814)
-* [Deprecated] Coded `dialCodeDelimiter` option - [Jack Anderson](https://github.com/jackwanders)
+* Coded `dialCodeDelimiter` option [now removed] - [Jack Anderson](https://github.com/jackwanders)
 * Coded AMD support, and other bug fixes - [Idris Mokhtarzada](https://github.com/idris)
 * Suggested handling disabled inputs - [rie2nbobon](https://github.com/rie2nbobon)
 * Coded `defaultCountry` option, initial code for `autoHideDialCode` option, code for `setNumber` public method and inspired [Lookup user's country](http://jackocnr.com/lib/intl-tel-input/examples/gen/default-country-ip.html) example - [dcoste](https://github.com/dcoste)
-* Suggested `getCountryData` and `setCountryData` static methods (and inspired localised country names) - [Christian Walde](https://github.com/wchristian)
+* Suggested `getCountryData` and `setCountryData` [now removed] static methods (and inspired localised country names) - [Christian Walde](https://github.com/wchristian)
 * Initial code for `onlyCountries` option - [Eumir Gaspar](https://github.com/corroded)
 * Suggested `selectCountry` public method - [James Sanderson](https://github.com/zofrex)
 
