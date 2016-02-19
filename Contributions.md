@@ -5,7 +5,7 @@
 | Sep 3, 2015 | Coded `customPlaceholder` option | [Ruhley](https://github.com/ruhley)
 | May 21, 2015 | Coded `geoIpLookup` option | [Timothy Ruhle](https://github.com/Tim-Intellipharm)
 | Feb 21, 2015 | Coded support for retina flag icons | [Patrick Wang](https://github.com/patw0929)
-| Feb 2, 2015 | Sponsored `allowExtensions` option [now removed] | Steve Lopez
+| Feb 2, 2015 | Sponsored `allowExtensions` option [now removed], and `getExtension` public method | Steve Lopez
 | Sep 21, 2014 | Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method | [T. Adam Price](https://github.com/tadarice)
 | Aug 22, 2014 | Suggested `getNumberType` public method | [Albert van 't Hart](https://github.com/avthart)
 | Jul 23, 2014 | Suggested support for countries with multiple dial codes | [pierre-vigier](https://github.com/pierre-vigier)
