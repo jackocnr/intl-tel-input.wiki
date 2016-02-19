@@ -3,6 +3,7 @@
 | Oct 15, 2015 | Coded `excludeCountries` and `dropdownContainer` options | [Casey Holzer](https://github.com/caseyjhol)
 | Sep 14, 2015 | Added CommonJS support | [Callum Macrae](https://github.com/callumacrae)
 | Sep 3, 2015 | Coded `customPlaceholder` option | [Ruhley](https://github.com/ruhley)
+| May 21, 2015 | Coded `geoIpLookup` option | [Timothy Ruhle](https://github.com/Tim-Intellipharm)
 | Feb 21, 2015 | Coded support for retina flag icons | [Patrick Wang](https://github.com/patw0929)
 | Feb 2, 2015 | Sponsored `allowExtensions` option [now removed] | Steve Lopez
 | Sep 21, 2014 | Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method | [T. Adam Price](https://github.com/tadarice)
