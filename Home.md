@@ -1,1 +1,1 @@
-Welcome to the intl-tel-input wiki!
+Welcome to the intl-tel-input wiki! See the Pages section on the right.
