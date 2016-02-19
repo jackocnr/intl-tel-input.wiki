@@ -20,7 +20,7 @@
 | Nov 7, 2013 | Coded `defaultCountry` option [now `initialCountry`], initial code for `autoHideDialCode` option, code for `setNumber` public method | [dcoste](https://github.com/dcoste)
 | Oct 31, 2013 | Suggested `getCountryData` and `setCountryData` [the setter is now removed] static methods (and inspired localised country names) | [Christian Walde](https://github.com/wchristian)
 | Oct 12, 2013 | Initial code for `onlyCountries` option | [Eumir Gaspar](https://github.com/corroded)
-| Jun 14, 2013 | Suggested `selectCountry` [now `setCountry`] public method | [James Sanderson](https://github.com/zofrex)
+| Jun 14, 2013 | Suggested `selectCountry` public method [now `setCountry`] | [James Sanderson](https://github.com/zofrex)
 
 Special thanks to [Léo Galley](https://github.com/kirkas) for all of his great help figuring out problems, finding elegant CSS and JavaScript solutions, and his general advice and support throughout the lifespan of this project.
 
