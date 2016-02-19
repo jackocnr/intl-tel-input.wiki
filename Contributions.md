@@ -20,7 +20,7 @@
 | ??? | Coded `defaultCountry` option, initial code for `autoHideDialCode` option, code for `setNumber` public method and inspired [Lookup user's country](http://jackocnr.com/lib/intl-tel-input/examples/gen/default-country-ip.html) example | [dcoste](https://github.com/dcoste)
 | ??? | Suggested `getCountryData` and `setCountryData` [now removed] static methods (and inspired localised country names) | [Christian Walde](https://github.com/wchristian)
 | ??? | Initial code for `onlyCountries` option | [Eumir Gaspar](https://github.com/corroded)
-| ??? | Suggested `selectCountry` public method | [James Sanderson](https://github.com/zofrex)
+| Jun 14, 2013 | Suggested `selectCountry` [now `setCountry`] public method | [James Sanderson](https://github.com/zofrex)
 
 Special thanks to [Léo Galley](https://github.com/kirkas) for all of his great help figuring out problems, finding elegant CSS and JavaScript solutions, and his general advice and support throughout the lifespan of this project.
 
