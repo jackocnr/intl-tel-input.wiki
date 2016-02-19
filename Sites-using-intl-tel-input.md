@@ -1,6 +1,7 @@
 **Version 6+** 
 - [AngelList](https://angel.co/jobs)
   - Plugin appears on the /jobs page when you're logged in (but only the first few times you view that page)
+  - Also you have to have a 100% completed profile, AND have filled out the separate [Job Seekers profile](https://angel.co/jobs#profile) as well!
 - [Triplebyte](https://triplebyte.com) 
   - Plugin appears on edit profile page (requires login)
 - [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
