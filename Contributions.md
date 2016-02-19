@@ -17,9 +17,9 @@
 | ??? | Coded `dialCodeDelimiter` option [now removed] | [Jack Anderson](https://github.com/jackwanders)
 | ??? | Coded AMD support, and other bug fixes | [Idris Mokhtarzada](https://github.com/idris)
 | ??? | Suggested handling disabled inputs | [rie2nbobon](https://github.com/rie2nbobon)
-| ??? | Coded `defaultCountry` option, initial code for `autoHideDialCode` option, code for `setNumber` public method and inspired [Lookup user's country](http://jackocnr.com/lib/intl-tel-input/examples/gen/default-country-ip.html) example | [dcoste](https://github.com/dcoste)
-| ??? | Suggested `getCountryData` and `setCountryData` [now removed] static methods (and inspired localised country names) | [Christian Walde](https://github.com/wchristian)
-| ??? | Initial code for `onlyCountries` option | [Eumir Gaspar](https://github.com/corroded)
+| Nov 7, 2013 | Coded `defaultCountry` [now `initialCountry`] option, initial code for `autoHideDialCode` option, code for `setNumber` public method and inspired [Lookup user's country](http://jackocnr.com/lib/intl-tel-input/examples/gen/default-country-ip.html) example | [dcoste](https://github.com/dcoste)
+| Oct 31, 2013 | Suggested `getCountryData` and `setCountryData` [the setter is now removed] static methods (and inspired localised country names) | [Christian Walde](https://github.com/wchristian)
+| Oct 12, 2013 | Initial code for `onlyCountries` option | [Eumir Gaspar](https://github.com/corroded)
 | Jun 14, 2013 | Suggested `selectCountry` [now `setCountry`] public method | [James Sanderson](https://github.com/zofrex)
 
 Special thanks to [Léo Galley](https://github.com/kirkas) for all of his great help figuring out problems, finding elegant CSS and JavaScript solutions, and his general advice and support throughout the lifespan of this project.
