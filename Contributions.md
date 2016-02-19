@@ -4,6 +4,7 @@
 | Sep 14, 2015 | Added CommonJS support | [Callum Macrae](https://github.com/callumacrae)
 | Sep 3, 2015 | Coded `customPlaceholder` option | [Ruhley](https://github.com/ruhley)
 | May 21, 2015 | Coded `geoIpLookup` option | [Timothy Ruhle](https://github.com/Tim-Intellipharm)
+| Mar 16, 2015 | Suggested `separateDialCode` option | [armyofda12mnkeys](https://github.com/armyofda12mnkeys)
 | Feb 21, 2015 | Coded support for retina flag icons | [Patrick Wang](https://github.com/patw0929)
 | Feb 2, 2015 | Sponsored `allowExtensions` option [now removed], and `getExtension` public method | Steve Lopez
 | Sep 21, 2014 | Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method | [T. Adam Price](https://github.com/tadarice)
