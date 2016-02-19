@@ -16,7 +16,7 @@
 | Jan 15, 2014 | Coded `dialCodeDelimiter` option [now removed] | [Jack Anderson](https://github.com/jackwanders)
 | Jan 14, 2014 | Coded AMD support, and other bug fixes | [Idris Mokhtarzada](https://github.com/idris)
 | Jan 8, 2014 | Suggested handling disabled inputs | [rie2nbobon](https://github.com/rie2nbobon)
-| Nov 7, 2013 | Coded `defaultCountry` option [now `initialCountry`], initial code for `autoHideDialCode` option, code for `setNumber` public method | [dcoste](https://github.com/dcoste)
+| Nov 7, 2013 | Coded `defaultCountry` option [now `initialCountry`], initial code for `autoHideDialCode` option, code for `setNumber` public method, and also suggested `defaultCountry`=`"auto"` option (IP lookup). | [dcoste](https://github.com/dcoste)
 | Oct 31, 2013 | Suggested `getCountryData` and `setCountryData` [the setter is now removed] static methods, and inspired localised country names | [Christian Walde](https://github.com/wchristian)
 | Oct 12, 2013 | Initial code for `onlyCountries` option | [Eumir Gaspar](https://github.com/corroded)
 | Jun 14, 2013 | Suggested `selectCountry` public method [now `setCountry`] | [James Sanderson](https://github.com/zofrex)
