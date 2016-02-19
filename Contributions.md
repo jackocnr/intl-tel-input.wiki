@@ -1,4 +1,4 @@
-| Date   | Contribution | User   |
+| ____Date____ | Contribution | _____User_____ |
 | :----: | :----------- | :----: |
 | Oct 15, 2015 | Coded `excludeCountries` and `dropdownContainer` options | [Casey Holzer](https://github.com/caseyjhol)
 | Sep 14, 2015 | Added CommonJS support | [Callum Macrae](https://github.com/callumacrae)
