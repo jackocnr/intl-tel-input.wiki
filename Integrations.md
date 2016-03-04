@@ -21,6 +21,7 @@ Here is a list of integrations I have found. I am not affiliated with any of the
 
 ### Yii
 - [Yii 1.1: intl-phone-input](http://www.yiiframework.com/extension/intl-phone-input)
+- [Yii2: PhoneInput](https://github.com/Borales/yii2-phone-input)
 
 ### Rails
 - [intl-tel-input-rails](https://github.com/ispyropoulos/intl-tel-input-rails)
