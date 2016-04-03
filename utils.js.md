@@ -11,7 +11,7 @@ intlTelInputUtils.formatNumber("07733123456", "gb", intlTelInputUtils.numberForm
 ```
 
 **getExampleNumber(countryCode, isNational, numberType)**  
-Get an example number for the given country. `isNational` is a bool, numberType is a `numberType` enum.
+Get an example number for the given country. `isNational` is a boolean, numberType is a `numberType` enum.
 ```js
 intlTelInputUtils.getExampleNumber("gb", true, intlTelInputUtils.numberType.FIXED_LINE);
 // returns "0121 234 5678"
