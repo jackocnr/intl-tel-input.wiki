@@ -7,14 +7,14 @@ Note: `countryCode` is optional (you can pass `null`) if `number` is a full inte
 Format the given number according to the given format (a `numberFormat` enum)
 ```js
 var formattedNumber = intlTelInputUtils.formatNumber("07733123456", "gb", intlTelInputUtils.numberFormat.INTERNATIONAL);
-// returns "+44 7733 123456"
+// "+44 7733 123456"
 ```
 
 **getExampleNumber(countryCode, isNational, numberType)**  
 Get an example number for the given country. `isNational` is a boolean, numberType is a `numberType` enum.
 ```js
 var exampleNumber = intlTelInputUtils.getExampleNumber("gb", true, intlTelInputUtils.numberType.FIXED_LINE);
-// returns "0121 234 5678"
+// "0121 234 5678"
 ```
 **getNumberType(number, countryCode)**  
 Get the type of the given number (returns a `numberType` enum).
@@ -41,7 +41,7 @@ switch (validationError) {
 Return a boolean for if the given number is valid.
 ```js
 var isValidNumber = intlTelInputUtils.isValidNumber("07733123455555555", "gb");
-// returns false
+// false
 ```
 
 ## Enums
