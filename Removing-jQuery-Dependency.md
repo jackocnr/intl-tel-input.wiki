@@ -1,6 +1,6 @@
 # jQuery features we are currently using
-Line numbers are from src/js/intlTelInput.js  
-Also see: [You Might Not Need jQuery](http://youmightnotneedjquery.com/), and then [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
+Important links: [You Might Not Need jQuery](http://youmightnotneedjquery.com/), and then [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
+Note: Line numbers are from src/js/intlTelInput.js  
 
 **Initialisation**  
 - `$.fn[pluginName] = function(options) {` on line 1197
