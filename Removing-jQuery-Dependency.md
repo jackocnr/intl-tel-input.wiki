@@ -31,12 +31,13 @@ e.g. `label.on("click" + this.ns, function(e) {` on line 375
 **Deferred objects/promises**  
 e.g. `new $.Deferred()` on line 100  
 e.g. `return $.when.apply(null, deferreds);` on line 1216  
+Should be replaced by ES6 Promises  
 
 **Utilities**
 - $.inArray
 - $.extend
 - $.isNumeric
 - $.trim
-- $.ajax
+- $.ajax (only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup)
 - $.each
 
