@@ -60,7 +60,11 @@ Just copy these from jQuery/Underscore source if need be?
 - $.each
   - Replace with regular for loop
 
+
+## Notes
+
 **Different ways of loading utils.js**
-- bundling it in with your main JS app
-- on plugin init using `utilsScript` option (waits for window.load) - the Deferred object wont resolve until it's loaded
-- lazy load it when you need it (e.g. for a popup) using static method `loadUtils`
+- If intlTelInput.js is loaded at page load time (meaning we can keep track of the window.load event), you can use the `utilsScript` option (waits for window.load)
+- If intlTelInput.js is lazy loaded (so it cannot keep track of the window.load event) you would use the static method `loadUtils`
+
+With BOTH options, if you specify a utilsScript option, then it will create a Deferred object which will only resolve when utils.js has finished loading - currently because we call `$(".intl-tel-input input").intlTelInput("handleUtils");`.
