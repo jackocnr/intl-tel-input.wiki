@@ -34,12 +34,14 @@ Line numbers are from src/js/intlTelInput.js
 - `return $.when.apply(null, deferreds);` on line 1216  
 Should be replaced by ES6 Promises  
 
-**Utilities**
+**Utilities**  
+Just copy these from jQuery source if need be.
 - $.inArray
-  - use native indexOf instead
+  - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead
 - $.extend
 - $.isNumeric
 - $.trim
+  - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim) and drop support for IE8
 - $.ajax
   - Only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup
 - $.each
