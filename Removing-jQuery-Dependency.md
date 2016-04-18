@@ -41,4 +41,5 @@ Should be replaced by ES6 Promises
 - $.ajax
   - Only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup
 - $.each
+  - Replace with regular for loop
 
