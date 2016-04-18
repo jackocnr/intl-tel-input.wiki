@@ -18,8 +18,9 @@ e.g. `this.telInput.wrap($("<div>", {` on line 233
 e.g. `}).insertBefore(this.telInput);` on line 239  
 
 **.attr()**  
-e.g. `$(element).attr("placeholder")` on line 65  
-e.g. `this.telInput.attr("autocomplete", "off");` on line 223  
+- `$(element).attr("placeholder")` on line 65  
+  - Just use [native placeholder property](http://www.w3schools.com/jsref/prop_text_placeholder.asp)
+- `this.telInput.attr("autocomplete", "off");` on line 223  
 
 **DOM manipulation**  
 e.g. `container.before(this.telInput).remove();` on line 1102  
@@ -42,4 +43,3 @@ Should be replaced by ES6 Promises
   - Only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup
 - $.each
   - Replace with regular for loop
-
