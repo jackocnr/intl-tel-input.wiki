@@ -2,9 +2,10 @@
 Important links: [You Might Not Need jQuery](http://youmightnotneedjquery.com/), and then [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
 Note: Line numbers are from src/js/intlTelInput.js  
 
-**Initialisation**  
+**Plugin stuff: initialisation, public methods**  
 - `$.fn[pluginName] = function(options) {` on line 1197
 - `$.data(this, "plugin_" + pluginName, instance);` on line 1212
+- `getNumber: function(format) {` on line 1116
 
 I guess instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to? This needs research.
 
@@ -58,3 +59,8 @@ Just copy these from jQuery/Underscore source if need be?
   - Only used for fetching utils.js - could replace with [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), but no support in IE or Safari - could recommend a polyfill, or could be left to the user as a function option, like `geoIpLookup` - I think I prefer this option.
 - $.each
   - Replace with regular for loop
+
+**Different ways of loading utils.js**
+- bundling it in with your main JS app
+- on plugin init using `utilsScript` option (waits for window.load) - the Deferred object wont resolve until it's loaded
+- lazy load it when you need it (e.g. for a popup) using static method `loadUtils`
