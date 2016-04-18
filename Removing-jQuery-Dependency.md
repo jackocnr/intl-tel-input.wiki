@@ -1,46 +1,44 @@
 # jQuery features we are currently using
 Line numbers are from src/js/intlTelInput.js
 
-### Selectors
-e.g. `$(window)` on line 49
+**Plugin code itself**
+e.g. `$.fn[pluginName] = function(options) {` on line 1197
+e.g. `$.data(this, "plugin_" + pluginName, instance);` on line 1212
 
-### Class manipulation
+**Selectors/Filters**  
+e.g. `$(window)` on line 49
+e.g. `this.countryList.children(".country")` on line 277
+e.g. `this.selectedFlagInner.parent();` on line 386
+
+**Class manipulation**  
 e.g. `$("body").addClass("iti-mobile");` on line 90
 
-### Element creation/insertion
-e.g. 
+**Element creation/insertion**  
+e.g. `this.telInput.wrap($("<div>", {` on line 233
+e.g. `}).insertBefore(this.telInput);` on line 239
 
-### .attr()
+**.attr()**  
 e.g. `$(element).attr("placeholder")` on line 65
+e.g. `this.telInput.attr("autocomplete", "off");` on line 223
 
-### DOM manipulation
+**DOM manipulation**  
+e.g. `container.before(this.telInput).remove();` on line 1102
 
+**event listening (with namespacing) inc .on() and .off()**  
+e.g. `$(window).load(function() {` on line 49
+e.g. `label.on("click" + this.ns, function(e) {` on line 375
 
-### event listening
+**$.extend**  
+e.g. `this.options = $.extend({}, defaults, options);` on line 57
 
-
-### $.extend
-
-
-### $.Deferred
+**Deferred objects/promises**  
 e.g. `new $.Deferred()` on line 100
+e.g. `return $.when.apply(null, deferreds);` on line 1216
 
-### $.inArray
+**Utilities**
+- $.inArray
+- $.isNumeric
+- $.trim
+- $.ajax
+- $.each
 
-
-### $.isNumeric
-
-
-### $.trim
-
-
-### $.ajax
-
-
-### $.data
-
-
-### $.when
-
-
-### $.each
