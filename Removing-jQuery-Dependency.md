@@ -35,6 +35,7 @@ Line numbers are from src/js/intlTelInput.js
 **Deferred objects/promises**  
 - `new $.Deferred()` on line 100  
 - `return $.when.apply(null, deferreds);` on line 1216  
+
 Should be replaced by ES6 Promises  
 
 **Utilities**  
