@@ -18,6 +18,8 @@ Line numbers are from src/js/intlTelInput.js
 - `this.telInput.wrap($("<div>", {` on line 233  
 - `}).insertBefore(this.telInput);` on line 239  
 
+Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement) etc
+
 **.attr()**  
 - `$(element).attr("placeholder")` on line 65  
   - Just use [native placeholder property](http://www.w3schools.com/jsref/prop_text_placeholder.asp)
