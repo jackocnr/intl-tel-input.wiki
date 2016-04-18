@@ -38,6 +38,7 @@ Should be replaced by ES6 Promises
 - $.extend
 - $.isNumeric
 - $.trim
-- $.ajax (only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup)
+- $.ajax
+  - Only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup
 - $.each
 
