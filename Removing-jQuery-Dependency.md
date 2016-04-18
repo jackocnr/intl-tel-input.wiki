@@ -5,6 +5,8 @@ Line numbers are from src/js/intlTelInput.js
 - `$.fn[pluginName] = function(options) {` on line 1197
 - `$.data(this, "plugin_" + pluginName, instance);` on line 1212
 
+I guess instead of this we just introduce a global function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to? This needs research.
+
 **Selectors/Filters**  
 - `$(window)` on line 49  
 - `this.countryList.children(".country")` on line 277  
