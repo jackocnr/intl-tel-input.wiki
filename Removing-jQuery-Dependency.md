@@ -14,7 +14,7 @@ I guess instead of this we just introduce a global function that creates a new i
 - `this.countryList.children(".country")` on line 277  
 - `this.selectedFlagInner.parent();` on line 386  
 
-Also see [document.getElementById](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById), and [document.getElementsByClassName](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementsByClassName), and [Node.childNodes](https://developer.mozilla.org/en-US/docs/Web/API/Node/childNodes) and [Node.parentNode](https://developer.mozilla.org/en-US/docs/Web/API/Node/parentNode). Research if jQuery provides fixes for browser bugs for these?
+Also see [document.getElementsByClassName](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementsByClassName), and [ParentNode.children](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode/children) and [Node.parentNode](https://developer.mozilla.org/en-US/docs/Web/API/Node/parentNode). Research if jQuery provides fixes for browser bugs for these?
 
 **Class manipulation**  
 - `$("body").addClass("iti-mobile");` on line 90 
