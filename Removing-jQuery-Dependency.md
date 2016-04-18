@@ -11,8 +11,8 @@ Line numbers are from src/js/intlTelInput.js
 - `this.selectedFlagInner.parent();` on line 386  
 
 **Class manipulation**  
-Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be
-- `$("body").addClass("iti-mobile");` on line 90  
+- `$("body").addClass("iti-mobile");` on line 90 
+  - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be 
 
 **Element creation/insertion**  
 - `this.telInput.wrap($("<div>", {` on line 233  
