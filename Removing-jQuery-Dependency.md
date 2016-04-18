@@ -67,4 +67,4 @@ Just copy these from jQuery/Underscore source if need be?
 - If intlTelInput.js is loaded at page load time (meaning we can keep track of the window.load event), you can use the `utilsScript` option (waits for window.load)
 - If intlTelInput.js is lazy loaded (so it cannot keep track of the window.load event) you would use the static method `loadUtils`
 
-With BOTH options, if you specify a utilsScript option, then it will create a Deferred object which will only resolve when utils.js has finished loading - currently because we call `$(".intl-tel-input input").intlTelInput("handleUtils");`.
+With BOTH options, if you specify a `utilsScript` option, then it will create a `Deferred` object which will only resolve when utils.js has finished loading - currently because we call `$(".intl-tel-input input").intlTelInput("handleUtils");`. Another result of this call is that every instance of the plugin will be updated when utils.js loads, so we will update the placeholder, and we will format the number (if `formatOnInit` is true).
