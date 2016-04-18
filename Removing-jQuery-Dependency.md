@@ -1,0 +1,14 @@
+jQuery features we are currently using:
+- selectors
+- element creation
+- DOM manipulation
+- event listening
+- $.extend
+- $.Deferred
+- $.inArray
+- $.isNumeric
+- $.trim
+- $.ajax
+- $.data
+- $.when
+- $.each
