@@ -36,6 +36,7 @@ Should be replaced by ES6 Promises
 
 **Utilities**
 - $.inArray
+  - use native indexOf instead
 - $.extend
 - $.isNumeric
 - $.trim
