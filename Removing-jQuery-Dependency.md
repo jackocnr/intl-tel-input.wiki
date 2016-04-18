@@ -1,7 +1,7 @@
 # jQuery features we are currently using
 Line numbers are from src/js/intlTelInput.js
 
-**Plugin code itself**  
+**Initialisation**  
 e.g. `$.fn[pluginName] = function(options) {` on line 1197  
 e.g. `$.data(this, "plugin_" + pluginName, instance);` on line 1212  
 
