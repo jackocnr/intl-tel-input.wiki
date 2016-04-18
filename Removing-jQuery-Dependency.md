@@ -26,9 +26,11 @@ Line numbers are from src/js/intlTelInput.js
 **DOM manipulation**  
 - `container.before(this.telInput).remove();` on line 1102  
 
-**event listening (with namespacing) inc .on() and .off()**  
+**Event listening (with namespacing) inc .on() and .off()**  
 - `$(window).load(function() {` on line 49  
 - `label.on("click" + this.ns, function(e) {` on line 375   
+- `that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534
+- `this.telInput.on("blur" + this.ns, function() {` on line 552
 
 **Deferred objects/promises**  
 - `new $.Deferred()` on line 100  
