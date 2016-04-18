@@ -38,7 +38,7 @@ Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Do
 - `new $.Deferred()` on line 100  
 - `return $.when.apply(null, deferreds);` on line 1216  
 
-Should be replaced by ES6 Promises  
+Should be replaced by ES6 Promises, though no support for IE, so we could say we require a polyfill, or maybe we could just use a callback option instead?  
 
 **Utilities**  
 Just copy these from jQuery source if need be.
