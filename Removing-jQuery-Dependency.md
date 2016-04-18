@@ -47,14 +47,14 @@ Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Do
 Should be replaced by ES6 Promises, though no support for IE, so we could say we require a polyfill, or maybe we could just use a callback option instead?  
 
 **Utilities**  
-Just copy these from jQuery source if need be.
+Just copy these from jQuery/Underscore source if need be?
 - $.inArray
   - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead
 - $.extend
 - $.isNumeric
 - $.trim
-  - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim) and drop support for IE8
+  - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim) and drop support for IE8? Or suggest a polyfill.
 - $.ajax
-  - Only used for fetching utils.js - could be left to the user as a function option, like geoIpLookup
+  - Only used for fetching utils.js - could replace with [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), but no support in IE or Safari - could recommend a polyfill, or could be left to the user as a function option, like `geoIpLookup` - I think I prefer this option.
 - $.each
   - Replace with regular for loop
