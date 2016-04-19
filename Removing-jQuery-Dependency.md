@@ -64,7 +64,9 @@ Just copy these from jQuery/Underscore source if need be?
 ## Notes
 
 **Different ways of loading utils.js**
-- If intlTelInput.js is loaded at page load time (meaning we can keep track of the window.load event), you can use the `utilsScript` option (waits for window.load)
-- If intlTelInput.js is lazy loaded (so it cannot keep track of the window.load event) you would use the static method `loadUtils`
+- If intlTelInput.js is loaded at page load time (meaning we can keep track of the window.load event), you can use the `utilsScript` option when initialising the plugin (waits for window.load)
+- If intlTelInput.js is lazy loaded (so it cannot keep track of the window.load event) you can use the static method `loadUtils` when ever you want (but most likely just after initialising plugin)
 
 With BOTH options, if you specify a `utilsScript` option, then it will create a `Deferred` object which will only resolve when utils.js has finished loading - currently this works because our script loading code calls `$(".intl-tel-input input").intlTelInput("handleUtils");` when it's done. Another result of this call is that every instance of the plugin will be updated when utils.js loads, so we will update the placeholder, and we will format the number (if `formatOnInit` is true).
+
+SOLUTION: just give them an example snippet of code for how to load utils.js using jQuery, and let them do it whenever they want. If they want to keep track of window.load that is up to them. Then in the success handler, advise them to call `$(".intl-tel-input input").intlTelInput("handleUtils");` the same way we do now, to tell all current instances that we now have utils.js loaded (this will both update their state e.g. placeholder, and resolve their Deferred objects).
