@@ -19,7 +19,8 @@ Also see [document.getElementsByClassName](https://developer.mozilla.org/en-US/d
 
 **Class manipulation**  
 - `$("body").addClass("iti-mobile");` on line 90 
-  - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be 
+  - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be (in this case, we can just append " iti-mobile")  
+TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.
 
 **Element creation/insertion**  
 - `this.telInput.wrap($("<div>", {` on line 233  
