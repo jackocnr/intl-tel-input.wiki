@@ -36,19 +36,13 @@ Research if jQuery provides fixes for browser bugs for these?
 
 TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.  
 
-**Element creation/insertion**  
-- `this.telInput.wrap($("<div>", {` on line 233  
-- `}).insertBefore(this.telInput);` on line 239  
-
-Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement) etc
-
-**.attr()**  
-- `$(element).attr("placeholder")` on line 65  
-  - Just use [native placeholder property](http://www.w3schools.com/jsref/prop_text_placeholder.asp)
-- `this.telInput.attr("autocomplete", "off");` on line 223  
-
-**DOM manipulation**  
-- `container.before(this.telInput).remove();` on line 1102  
+**Element manipulation**  
+- Creation: `this.telInput.wrap($("<div>", {` on line 233
+  - Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
+- Insertion: `}).insertBefore(this.telInput);` on line 239
+- Removal: `container.before(this.telInput).remove();` on line 1102
+- Access/modify properties: `that.telInput.prop("disabled")` on line 391
+- Access/modify attributes: - `this.telInput.attr("autocomplete", "off");` on line 223  
 
 **Event listening (with namespacing) inc .on() and .off()**  
 - `$(window).load(function() {` on line 49  
