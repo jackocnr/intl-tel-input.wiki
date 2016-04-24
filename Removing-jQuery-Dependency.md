@@ -66,7 +66,7 @@ Just copy these from jQuery/Underscore source if need be?
 - $.extend
   - Copy from jQuery source?
 - $.isNumeric
-  - From jQuery source: `!isNaN( obj - parseFloat( obj ) );`
+  - From [jQuery source](https://github.com/jquery/jquery/blob/91850ecbbe04ad8f5d89dc050aa1d9002047c435/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
 - $.trim
   - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim) (suggest polyfill for IE8)
 - $.ajax
