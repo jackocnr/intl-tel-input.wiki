@@ -1,9 +1,9 @@
-# jQuery features we are currently using
 Important links
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
 - [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
 - [jQuery Annotated Source](http://robflaherty.github.io/jquery-annotated-source/) (v1.6)
 
+# jQuery features we are currently using
 Note: Line numbers are from src/js/intlTelInput.js  
 
 **Plugin stuff: initialisation, public methods**  
@@ -64,7 +64,9 @@ Just copy these from jQuery/Underscore source if need be?
 - $.inArray
   - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead (suggest polyfill for IE8)
 - $.extend
+  - Copy from jQuery source?
 - $.isNumeric
+  - From jQuery source: `!isNaN( obj - parseFloat( obj ) );`
 - $.trim
   - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim) (suggest polyfill for IE8)
 - $.ajax
