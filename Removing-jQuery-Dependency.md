@@ -61,6 +61,7 @@ Just copy these from jQuery/Underscore source if need be?
   - Only used for fetching utils.js - could replace with [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), but no support in IE or Safari - could recommend a polyfill, or could be left to the user as a function option, like `geoIpLookup` - I think I prefer this option.
 - $.each
   - Replace with regular for loop
+  - Note: no point in doing this yet, as it's only used by the plugin initialisation code
 
 
 ## Notes
