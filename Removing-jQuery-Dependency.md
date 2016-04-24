@@ -15,7 +15,13 @@ I guess instead of this we just expose a function that creates a new instance, l
 - `this.countryList.children(".country")` on line 277  
 - `this.selectedFlagInner.parent();` on line 386  
 
-Also see [document.getElementsByClassName](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementsByClassName), and [ParentNode.children](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode/children) and [Node.parentNode](https://developer.mozilla.org/en-US/docs/Web/API/Node/parentNode). Research if jQuery provides fixes for browser bugs for these?
+Native solutions
+- Find by selector: [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll) (IE9+)
+  - Also works for `.find()`
+- Children: [ParentNode.children](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode/children)
+- Parent: [Node.parentNode](https://developer.mozilla.org/en-US/docs/Web/API/Node/parentNode)
+
+Research if jQuery provides fixes for browser bugs for these?
 
 **Class manipulation**  
 - `$("body").addClass("iti-mobile");` on line 90 
