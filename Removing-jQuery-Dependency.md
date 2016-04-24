@@ -1,5 +1,9 @@
 # jQuery features we are currently using
-Important links: [You Might Not Need jQuery](http://youmightnotneedjquery.com/), and then [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
+Important links
+- [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
+- [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
+- [jQuery Annotated Source](http://robflaherty.github.io/jquery-annotated-source/) (v1.6)
+
 Note: Line numbers are from src/js/intlTelInput.js  
 
 **Plugin stuff: initialisation, public methods**  
