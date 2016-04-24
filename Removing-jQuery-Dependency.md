@@ -66,8 +66,8 @@ Should be replaced by ES6 Promises, though no support for IE, so we could say we
 Just copy these from jQuery/Underscore source if need be?
 - $.inArray
   - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead (suggest polyfill for IE8)
-- $.extend
-  - Copy from jQuery source?
+- $.extend (shallow extend)
+  - See jQuery source, but basically just do a simple loop and check `hasOwnProperty` before overriding
 - $.isNumeric
   - From [jQuery source](https://github.com/jquery/jquery/blob/master/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
 - $.trim
