@@ -1,7 +1,10 @@
 Important links
+- [jQuery master source](https://github.com/jquery/jquery/tree/master/src)
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
 - [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
 - [jQuery Annotated Source](http://robflaherty.github.io/jquery-annotated-source/) (v1.6)
+- [Microsoft drop support for IE8, 9 and 10](https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support)
+  - So basically we should stop worrying about these because soon they will be obsolete
 
 # jQuery features we are currently using
 Note: Line numbers are from src/js/intlTelInput.js  
