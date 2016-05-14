@@ -85,7 +85,7 @@ Manual snippet (using jQuery's $.ajax):
 function loadUtils() {
   if (!window.intlTelInputUtils) {
     $.ajax({
-      url: "/path/to/utils.js",
+      url: "/path/to/utils.js", // also available here: https://cdnjs.com/libraries/intl-tel-input
       complete: function() {
         // tell all instances that the utils request is complete
         $(".intl-tel-input input").intlTelInput("handleUtils");
