@@ -80,7 +80,7 @@ With BOTH options, if you specify a `utilsScript` option, then it will create a 
 
 SOLUTION: just give them an example snippet of code for how to load utils.js (e.g. using jQuery), and let them do it whenever they want - if they want to keep track of window.load that is up to them. Then in the success handler, advise them to call `$(".intl-tel-input input").intlTelInput("handleUtils");` the same way we do now, to tell all current instances that we now have utils.js loaded - this will both update their state (e.g. placeholder), and resolve their Deferred objects. Also have a `waitForUtils` option, which when `true` will create a deferred object that only resolves when `handleUtils` is called (or straight away if window.intlTelInputUtils already exists).
 
-Manual snippet:
+Manual snippet (using jQuery's $.ajax):
 ```js
 function loadUtils(path) {
   if (!window.intlTelInputUtils) {
@@ -96,11 +96,13 @@ function loadUtils(path) {
   }
 }
 ```
-Note: if you might be initialising the plugin at page load time, we recommend you wait until the window.load event before you start loading utils.js. To do that, you need to keep track of the window.load event, as this cannot be checked retrospectively:
-```js
+Note: if you might be initialising the plugin at page load time, we recommend you wait until the window.load event before you start loading utils.js. To do that, you need to keep track of the window.load event, as this cannot be checked retrospectively, so include the following code ***in your page*** (to make sure it executes before the window.load event fires!):
+```html
+<script>
 $(window).load(function() {
   window.windowLoaded = true;
 });
+</script>
 ```
 Then when you initialise the plugin, before loading utils.js, you can check if that event has already fired and if not then wait for it:
 ```js
