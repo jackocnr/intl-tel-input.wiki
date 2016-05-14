@@ -99,9 +99,9 @@ function loadUtils(path) {
 Note: if you might be initialising the plugin at page load time, we recommend you wait until the window.load event before you start loading utils.js. To do that, you need to keep track of the window.load event, as this cannot be checked retrospectively, so include the following code ***in your page*** (to make sure it executes before the window.load event fires!):
 ```html
 <script>
-$(window).load(function() {
-  window.windowLoaded = true;
-});
+  $(window).load(function() {
+    window.windowLoaded = true;
+  });
 </script>
 ```
 Then when you initialise the plugin, before loading utils.js, you can check if that event has already fired and if not then wait for it:
