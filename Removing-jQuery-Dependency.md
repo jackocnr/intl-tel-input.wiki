@@ -82,10 +82,10 @@ SOLUTION: just give them an example snippet of code for how to load utils.js (e.
 
 Manual snippet (using jQuery's $.ajax):
 ```js
-function loadUtils(path) {
+function loadUtils() {
   if (!window.intlTelInputUtils) {
     $.ajax({
-      url: path,
+      url: "/path/to/utils.js",
       complete: function() {
         // tell all instances that the utils request is complete
         $(".intl-tel-input input").intlTelInput("handleUtils");
@@ -107,10 +107,10 @@ Note: if you might be initialising the plugin at page load time, we recommend yo
 Then when you initialise the plugin, before loading utils.js, you can check if that event has already fired and if not then wait for it:
 ```js
 if (window.windowLoaded) {
-  loadUtils(path);
+  loadUtils();
 } else {
   $(window).load(function() {
-    loadUtils(path);
+    loadUtils();
   });
 }
 ```
