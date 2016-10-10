@@ -8,6 +8,8 @@
   - Plugin appears when you click "Got a question?"
 - [Sign2Pay Docs](http://docs.sign2pay.com)
   - Plugin appears in the "seeing is believing" div
+- [Pipefy] (http://www.pipefy.com)
+  - Plugin appears when the user signup for an account
 
 **Older versions**  
 
