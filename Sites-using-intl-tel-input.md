@@ -2,14 +2,14 @@
 - [AngelList](https://angel.co)
   - Plugin appears on the user settings page (requires login)
 - [Triplebyte](https://triplebyte.com) 
-  - Plugin appears on edit profile page (requires login)
+  - Plugin appears on the user settings page (requires login)
 - [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
-  - Plugin appears when you click "Got a question?"
+  - Plugin appears on the user settings page (requires login)
 - [Sign2Pay Docs](http://docs.sign2pay.com)
   - Plugin appears on the right, in the "Seeing is believing" section
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
-  - Plugin appears in the share project popup when you click SMS (requires login)
+  - Plugin appears in the share project popup, under the SMS tab (requires login)
 - [LinkTexting](https://www.linktexting.com)
   - Plugin appears on homepage
