@@ -6,7 +6,7 @@
 - [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
   - Plugin appears when you click "Got a question?"
 - [Sign2Pay Docs](http://docs.sign2pay.com)
-  - Plugin appears in the "seeing is believing" div
+  - Plugin appears on the right, in the "Seeing is believing" section
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
