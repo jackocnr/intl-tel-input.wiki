@@ -1,4 +1,7 @@
-Important links
+## Update (Nov 5th 2016)
+In order to make this project feasible, I've decided the way to proceed is to use native methods wherever possible, even if there is not universal support. People who want to support old browsers can use polyfills.
+
+## Important links
 - [jQuery master source](https://github.com/jquery/jquery/tree/master/src)
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
 - [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
@@ -6,7 +9,7 @@ Important links
 - [Microsoft drop support for IE8, 9 and 10](https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support)
   - So basically we should stop worrying about these because soon they will be obsolete
 
-# jQuery features we are currently using
+## jQuery features we are currently using
 Note: Line numbers are from src/js/intlTelInput.js  
 
 **Plugin stuff: initialisation, public methods**  
@@ -58,7 +61,7 @@ Just copy these from jQuery/Underscore source if need be?
 - $.inArray
   - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead (suggest polyfill for IE8)
 - $.extend (shallow extend)
-  - See jQuery source, but basically just do a simple loop and check `hasOwnProperty` before overriding
+  - Use native [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
 - $.isNumeric
   - From [jQuery source](https://github.com/jquery/jquery/blob/master/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
 - $.trim
