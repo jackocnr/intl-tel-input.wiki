@@ -3,6 +3,8 @@
   - Plugin appears on the user settings page (requires login)
 - [Triplebyte](https://triplebyte.com) 
   - Plugin appears on the user settings page (requires login)
+- [Intuit](https://accounts.intuit.com)
+  - Plugin appears on the reset password flow
 - [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
   - Plugin appears on the user settings page (requires login)
 - [Sign2Pay Docs](http://docs.sign2pay.com)
