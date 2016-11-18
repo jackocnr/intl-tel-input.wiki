@@ -9,6 +9,8 @@
   - Plugin appears on the user settings page (requires login)
 - [Sign2Pay Docs](http://docs.sign2pay.com)
   - Plugin appears on the right, in the "Seeing is believing" section
+- [ZipMatch](http://www.zipmatch.com)
+  - Plugin appears in signup form
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
