@@ -21,3 +21,7 @@
   - Plugin appears in the share project popup, under the SMS tab (requires login)
 - [LinkTexting](https://www.linktexting.com)
   - Plugin appears on homepage
+
+**Resources**
+- [PublicWWW](https://publicwww.com/websites/intltelinput/)
+- [NerdyData](https://nerdydata.com/search?query=intltelinput)
