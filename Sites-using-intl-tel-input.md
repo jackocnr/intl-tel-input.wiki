@@ -13,6 +13,8 @@
   - Plugin appears in signup form
 - [STA Travel](http://www.statravel.co.uk)
   - Plugin appears in "Call me back" modal (tho at the time of writing they had some CSS problems)
+- [Sync.me](https://sync.me)
+  - Plugin appears in the middle of their splash page!
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
