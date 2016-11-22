@@ -59,13 +59,13 @@ Should be replaced by ES6 Promises.
 ### Utilities
 Just copy these from jQuery/Underscore source if need be?
 - $.inArray
-  - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead (suggest polyfill for IE8)
+  - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead
 - $.extend (shallow extend)
   - Use native [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
 - $.isNumeric
   - From [jQuery source](https://github.com/jquery/jquery/blob/master/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
 - $.trim
-  - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim) (suggest polyfill for IE8)
+  - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)
 - $.ajax
   - Only used for fetching utils.js - could replace with [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), but no support in IE or Safari - could recommend a polyfill, or could be left to the user as a function option, like `geoIpLookup` - I think I prefer this option.
 - $.each
