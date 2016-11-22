@@ -12,14 +12,14 @@ In order to make this project feasible, I've decided the way to proceed is to us
 ## jQuery features we are currently using
 Note: Line numbers are from src/js/intlTelInput.js  
 
-**Plugin stuff: initialisation, public methods**  
+### Plugin stuff: initialisation, public methods
 - `$.fn[pluginName] = function(options) {` on line 1197
 - `$.data(this, "plugin_" + pluginName, instance);` on line 1212
 - `getNumber: function(format) {` on line 1116
 
 I guess instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to? This needs research.
 
-**Selectors/Filters**  
+### Selectors/Filters
 - `$(window)` on line 49  
   - Just use [window.onload](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onload)
 - `this.countryList.children(".country")` on line 277  
@@ -33,7 +33,7 @@ Native solutions
 
 Research if jQuery provides fixes for browser bugs for these?
 
-**Element manipulation**  
+### Element manipulation
 - Creation: `this.telInput.wrap($("<div>", {` on line 233
   - Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
 - Insertion: `}).insertBefore(this.telInput);` on line 239
@@ -44,19 +44,19 @@ Research if jQuery provides fixes for browser bugs for these?
   - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be (in this case, we can just append " iti-mobile")  
   - TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.  
 
-**Event listening (with namespacing) inc .on() and .off()**  
+### Event listening (with namespacing) inc .on() and .off()
 - `$(window).load(function() {` on line 49  
 - `label.on("click" + this.ns, function(e) {` on line 375   
 - `that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534
 - `this.telInput.on("blur" + this.ns, function() {` on line 552
 
-**Deferred objects/promises**  
+### Deferred objects/promises
 - `new $.Deferred()` on line 100  
 - `return $.when.apply(null, deferreds);` on line 1216  
 
-Should be replaced by ES6 Promises, though no support for IE, so we could say we require a polyfill, or maybe we could just use a callback option instead?  
+Should be replaced by ES6 Promises.
 
-**Utilities**  
+### Utilities
 Just copy these from jQuery/Underscore source if need be?
 - $.inArray
   - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead (suggest polyfill for IE8)
@@ -75,7 +75,7 @@ Just copy these from jQuery/Underscore source if need be?
 
 ## Notes
 
-**Different ways of loading utils.js**
+### Different ways of loading utils.js
 - If intlTelInput.js is loaded at page load time (meaning we can keep track of the window.load event), you can use the `utilsScript` option when initialising the plugin (waits for window.load)
 - If intlTelInput.js is lazy loaded (so it cannot keep track of the window.load event) you can use the static method `loadUtils` when ever you want (incl. before or after initialising the plugin)
 
