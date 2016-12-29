@@ -1,5 +1,5 @@
 ## Update (Nov 5th 2016)
-In order to make this project feasible, I've decided the way to proceed is to use native methods wherever possible, even if there is not universal support. People who want to support old browsers can use polyfills.
+In order to make this project feasible, we will only support the latest version of all major browsers, which will enable us to use all standardised native methods (and recommend polyfills for browsers that are not standards compliant).
 
 ## Important links
 - [jQuery master source](https://github.com/jquery/jquery/tree/master/src)
