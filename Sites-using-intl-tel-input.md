@@ -15,6 +15,8 @@
   - Plugin appears in "Call me back" modal
 - [Sync.me](https://sync.me)
   - Plugin appears in the middle of their splash page!
+- [WanderZoom] (https://wanderzoom.co)
+  - Plugin appears in signup form
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
