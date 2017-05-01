@@ -3,20 +3,10 @@
   - Plugin appears on the reset password flow
 - [AngelList](https://angel.co)
   - Plugin appears on the user settings page (requires login)
+- [Digital Ocean](https://www.digitalocean.com/)
+  - Plugin appears when enabling two-factor authentication and you select the "SMS" option
 - [Triplebyte](https://triplebyte.com) 
   - Plugin appears on the user settings page (requires login)
-- [incrediblue](https://www.incrediblue.com/yachts/Greece/Dodecanese/1398)
-  - Plugin appears on the user settings page (requires login)
-- [Sign2Pay Docs](http://docs.sign2pay.com)
-  - Plugin appears on the right, in the "Seeing is believing" section
-- [ZipMatch](http://www.zipmatch.com)
-  - Plugin appears in signup form
-- [STA Travel](http://www.statravel.co.uk)
-  - Plugin appears in "Call me back" modal
-- [Sync.me](https://sync.me)
-  - Plugin appears in the middle of their splash page!
-- [WanderZoom](https://wanderzoom.co)
-  - Plugin appears in signup form
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
