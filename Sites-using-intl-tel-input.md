@@ -1,6 +1,6 @@
 **Version 6+** 
-- [Intuit](https://accounts.intuit.com)
-  - Plugin appears on the reset password flow
+- [Intuit Accounts](https://accounts.intuit.com)
+  - Plugin appears on the reset password flow, or when you edit your profile, under 'Security'
 - [AngelList](https://angel.co)
   - Plugin appears on the user settings page (requires login)
 - [Digital Ocean](https://www.digitalocean.com/)
