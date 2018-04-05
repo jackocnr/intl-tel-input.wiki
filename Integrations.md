@@ -3,6 +3,9 @@ Here is a list of integrations I have found. I am not affiliated with any of the
 ### Wordpress
 - [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/)
 
+### Drupal
+- [Webform (Drupal 8)](https://www.drupal.org/project/webform)
+- [International Phone Field](https://www.drupal.org/project/international_phone)
 ### React
 - [react-intl-tel-input](https://github.com/patw0929/react-intl-tel-input)
 - [react-telephone-input](https://github.com/mukeshsoni/react-telephone-input)
