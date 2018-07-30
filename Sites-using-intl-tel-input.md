@@ -7,6 +7,8 @@
   - Plugin appears when enabling two-factor authentication and you select the "SMS" option
 - [Triplebyte](https://triplebyte.com) 
   - Plugin appears on the user settings page (requires login)
+- [Microsoft Edge Tips](https://microsoftedgetips.microsoft.com)
+  - Plugin appears on the homepage
 
 **Older versions**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
