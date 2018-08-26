@@ -18,7 +18,7 @@ Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)
 - `$.data(this, "plugin_" + pluginName, instance);` on line 1212
 - `getNumber: function(format) {` on line 1116
 
-I guess instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to? This needs research.
+Instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to, along with the initialisation options - see proof-of-concept codepen - link above.
 
 ### Selectors/Filters
 - ~~`$(window)` on line 49~~  
