@@ -36,11 +36,11 @@ Research if jQuery provides fixes for browser bugs for these?
 ### Element manipulation
 - Creation: `this.telInput.wrap($("<div>", {` on line 233
   - Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
-- Insertion: `}).insertBefore(this.telInput);` on line 239
-- Removal: `container.before(this.telInput).remove();` on line 1102
-- Access/modify properties: `that.telInput.prop("disabled")` on line 391
-- Access/modify attributes: - `this.telInput.attr("autocomplete", "off");` on line 223
-- Add/remove classes: `$("body").addClass("iti-mobile");` on line 90 
+- Insertion: `insertBefore(this.telInput)` on line 239
+- Removal: `container.before(this.telInput).remove()` on line 1102
+- Access/modify properties: `telInput.prop("disabled")` on line 391
+- Access/modify attributes: - `telInput.attr("autocomplete", "off")` on line 223
+- Add/remove classes: `$("body").addClass("iti-mobile")` on line 90 
   - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be (in this case, we can just append " iti-mobile")  
   - TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.  
 
