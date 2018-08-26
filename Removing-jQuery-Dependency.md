@@ -75,6 +75,9 @@ Just copy these from jQuery/Underscore source if need be?
 ## Notes
 
 ### Different ways of loading utils.js
+
+Current implementation:
+
 - If intlTelInput.js is loaded at page load time (meaning we can keep track of the window.load event), you can use the `utilsScript` option when initialising the plugin (waits for window.load)
 - If intlTelInput.js is lazy loaded (so it cannot keep track of the window.load event) you can use the static method `loadUtils` when ever you want (incl. before or after initialising the plugin)
 
