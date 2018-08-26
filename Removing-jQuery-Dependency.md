@@ -49,6 +49,8 @@ Research if jQuery provides fixes for browser bugs for these?
 - `that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534
 - `this.telInput.on("blur" + this.ns, function() {` on line 552
 
+Note: don't need namespacing with pure JS - just use `addEventListener`, and keep a reference to the handler function and then pass that reference to `removeEventListener` and it will only remove that listener.
+
 ### Deferred objects/promises
 - `new $.Deferred()` on line 100  
 - `return $.when.apply(null, deferreds);` on line 1216  
