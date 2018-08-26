@@ -45,7 +45,6 @@ Research if jQuery provides fixes for browser bugs for these?
   - TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.  
 
 ### Event listening (with namespacing) inc .on() and .off()
-- `$(window).load(function() {` on line 49  
 - `label.on("click" + this.ns, function(e) {` on line 375   
 - `that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534
 - `this.telInput.on("blur" + this.ns, function() {` on line 552
