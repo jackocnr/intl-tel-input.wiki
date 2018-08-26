@@ -22,7 +22,6 @@ Instead of this we just expose a function that creates a new instance, like [Mom
 
 ### Selectors/Filters
 - ~~`$(window)` on line 49~~  
-  - ~~Just use [window.onload](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onload)~~
 - `this.countryList.children(".country")` on line 277  
 - `this.selectedFlagInner.parent();` on line 386  
 
@@ -59,13 +58,9 @@ Should be replaced by ES6 Promises.
 ### Utilities
 Just copy these from jQuery/Underscore source if need be?
 - ~~$.inArray~~
-  - ~~use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead~~
 - ~~$.extend (shallow extend)~~
-  - ~~Use simple for..in loop and Object.hasOwnProperty~~
 - ~~$.isNumeric~~
-  - ~~Use isNaN and parseInt: https://stackoverflow.com/a/8935649/217866~~
 - ~~$.trim~~
-  - ~~use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)~~
 - $.ajax
   - See proposed solution below
 
