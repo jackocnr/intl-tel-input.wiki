@@ -59,8 +59,8 @@ Should be replaced by ES6 Promises.
 Just copy these from jQuery/Underscore source if need be?
 - ~~$.inArray~~
   - ~~use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead~~
-- $.extend (shallow extend)
-  - Use native [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
+- ~~$.extend (shallow extend)~~
+  - ~~Use simple for..in loop~~
 - $.isNumeric
   - From [jQuery source](https://github.com/jquery/jquery/blob/master/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
 - ~~$.trim~~
