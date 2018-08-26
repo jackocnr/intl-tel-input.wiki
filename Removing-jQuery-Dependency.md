@@ -9,8 +9,8 @@ In order to make this project feasible, we will only support the latest version 
 - [Microsoft drop support for IE8, 9 and 10](https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support)
   - So basically we should stop worrying about these because soon they will be obsolete
 
-## jQuery features we are currently using
-Note: Line numbers are from src/js/intlTelInput.js  
+## To do
+Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)  
 
 ### Plugin stuff: initialisation, public methods
 - `$.fn[pluginName] = function(options) {` on line 1197
@@ -58,14 +58,14 @@ Should be replaced by ES6 Promises.
 
 ### Utilities
 Just copy these from jQuery/Underscore source if need be?
-- $.inArray
-  - use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead
+- ~~$.inArray~~
+  - ~~use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead~~
 - $.extend (shallow extend)
   - Use native [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
 - $.isNumeric
   - From [jQuery source](https://github.com/jquery/jquery/blob/master/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
-- $.trim
-  - use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)
+- ~~$.trim~~
+  - ~~use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)~~
 - $.ajax
   - Only used for fetching utils.js - could replace with [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), but no support in IE or Safari - could recommend a polyfill, or could be left to the user as a function option, like `geoIpLookup` - I think I prefer this option.
 - $.each
