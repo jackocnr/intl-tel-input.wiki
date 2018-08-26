@@ -67,9 +67,6 @@ Just copy these from jQuery/Underscore source if need be?
   - ~~use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)~~
 - $.ajax
   - See proposed solution below
-- $.each
-  - Replace with regular for loop
-  - Note: no point in doing this yet, as it's only used by the plugin initialisation code
 
 
 ## Notes
