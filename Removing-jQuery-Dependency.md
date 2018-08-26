@@ -20,8 +20,8 @@ Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)
 I guess instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to? This needs research.
 
 ### Selectors/Filters
-- `$(window)` on line 49  
-  - Just use [window.onload](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onload)
+- ~~`$(window)` on line 49~~  
+  - ~~Just use [window.onload](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onload)~~
 - `this.countryList.children(".country")` on line 277  
 - `this.selectedFlagInner.parent();` on line 386  
 
