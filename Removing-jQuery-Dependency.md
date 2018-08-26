@@ -60,9 +60,9 @@ Just copy these from jQuery/Underscore source if need be?
 - ~~$.inArray~~
   - ~~use [native indexOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf) instead~~
 - ~~$.extend (shallow extend)~~
-  - ~~Use simple for..in loop~~
-- $.isNumeric
-  - From [jQuery source](https://github.com/jquery/jquery/blob/master/src/core.js#L217): `!isNaN( obj - parseFloat( obj ) );`
+  - ~~Use simple for..in loop and Object.hasOwnProperty~~
+- ~~$.isNumeric~~
+  - ~~Use isNaN and parseInt: https://stackoverflow.com/a/8935649/217866~~
 - ~~$.trim~~
   - ~~use [native trim](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)~~
 - $.ajax
