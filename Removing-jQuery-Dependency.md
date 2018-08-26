@@ -1,13 +1,14 @@
-## Update (Nov 5th 2016)
 In order to make this project feasible, we will only support the latest version of all major browsers, which will enable us to use all standardised native methods (and recommend polyfills for browsers that are not standards compliant).
 
 ## Important links
+- [Issue thread](https://github.com/jackocnr/intl-tel-input/issues/405) for discussion
+- [Proof of concept](https://github.com/jackocnr/intl-tel-input/issues/405) codepen with just basic features working
 - [jQuery master source](https://github.com/jquery/jquery/tree/master/src)
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
 - [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
 - [jQuery Annotated Source](http://robflaherty.github.io/jquery-annotated-source/) (v1.6)
 - [Microsoft drop support for IE8, 9 and 10](https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support)
-  - So basically we should stop worrying about these because soon they will be obsolete
+  - So we should not worry about these as they are now obsolete
 
 ## To do
 Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)  
