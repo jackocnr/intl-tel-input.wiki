@@ -83,43 +83,10 @@ Current implementation:
 
 With BOTH options, if you specify a `utilsScript` option, then it will create a `Deferred` object which will only resolve when utils.js has finished loading - currently this works because our script loading code calls `$(".intl-tel-input input").intlTelInput("handleUtils");` when it's done. Another result of this call is that every instance of the plugin will be updated when utils.js loads, so we will update the placeholder, and we will format the number (if `formatOnInit` is true).
 
-UPDATE 06.03.16 (see fetch-utils branch) - instead of below solution, I think the simpler option would be to change the `utilsScript` option to `fetchUtils`, which expects a function (like `geoIpLookup`), and the example will just be a 6 line ajax call (like below, except the function will receive a `callback` arg, which they should call on `complete`), and we only invoke their function on window.load. This is a nice simple solution and will solve the problem for most people. We can also add a boolean option e.g. `forceFetch`, which will tell it not to wait for window.load event, for those who have lazy loaded the plugin. For those crazy cats who want to load the utils script before initializing the plugin, I'm sure they can handle that manually.
+Proposed implementation:
 
-====== OLD ======
+Without jQuery, it doesn't make sense to impose our own Ajax technique (and hence the required dependencies/polyfills of that choice), so I think we should open this up to the developer in a similar fashion to the `geoIpLookup` option. So instead of the current `utilsScript` option, we will support a `fetchUtils` option which takes a function that fetches the utils script however they like, and when it's finished they simply have to invoke the provided callback (again, similar to the `geoIpLookup` option).
 
-SOLUTION: just give them an example snippet of code for how to load utils.js (e.g. using jQuery), and let them do it whenever they want - if they want to keep track of window.load that is up to them. Then in the success handler, advise them to call `$(".intl-tel-input input").intlTelInput("handleUtils");` the same way we do now, to tell all current instances that we now have utils.js loaded - this will both update their state (e.g. placeholder), and resolve their Deferred objects. Also have a `waitForUtils` option, which when `true` will create a deferred object that only resolves when `handleUtils` is called (or straight away if window.intlTelInputUtils already exists).
+We can provide the following functionality around this: first check if `window.intlTelInputUtils` already exists (in which case skip the request), only trigger the request on `window.load` (to save blocking the rest of the page), set a global `startedLoadingUtilsScript` (to make sure we only start the request once), and only resolve the plugin's initialisation promise when the request has finished (so they know when the plugin has completely finished initialising).
 
-Manual snippet (using jQuery's $.ajax):
-```js
-function loadUtils() {
-  if (!window.intlTelInputUtils) {
-    $.ajax({
-      url: "/path/to/utils.js", // also available here: https://cdnjs.com/libraries/intl-tel-input
-      complete: function() {
-        // tell all instances that the utils request is complete
-        $(".intl-tel-input input").intlTelInput("handleUtils");
-      },
-      dataType: "script",
-      cache: true
-    });
-  }
-}
-```
-Note: if you might be initialising the plugin at page load time, we recommend you wait until the window.load event before you start loading utils.js. To do that, you need to keep track of the window.load event, as this cannot be checked retrospectively, so include the following code ***in your page*** (to make sure it executes before the window.load event fires!):
-```html
-<script>
-  $(window).load(function() {
-    window.windowLoaded = true;
-  });
-</script>
-```
-Then when you initialise the plugin, before loading utils.js, you can check if that event has already fired and if not then wait for it:
-```js
-if (window.windowLoaded) {
-  loadUtils();
-} else {
-  $(window).load(function() {
-    loadUtils();
-  });
-}
-```
+Also for those that want to lazy-load the plugin script (so we don't have access to the `window.load` event) we should provide a `fetchUtilsImmediately` option to fetch the utils script immediately (replicating the current `loadUtils` method behaviour).
