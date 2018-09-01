@@ -2,7 +2,7 @@ In order to make this project feasible, we will only support the latest version 
 
 ## Important links
 - [Issue thread](https://github.com/jackocnr/intl-tel-input/issues/405) for discussion
-- [Proof of concept](https://github.com/jackocnr/intl-tel-input/issues/405) codepen with just basic features working
+- [Proof of concept](https://codepen.io/jackocnr/pen/eBbMPY) codepen with just basic features working
 - [Converting jQuery to JavaScript](https://github.com/jackocnr/intl-tel-input/wiki/Converting-jQuery-to-JavaScript) - wiki page with notes from creating the proof-of-concept
 - [jQuery master source](https://github.com/jquery/jquery/tree/master/src)
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
