@@ -28,9 +28,9 @@ Native solutions
 Research if jQuery provides fixes for browser bugs for these?
 
 ### Element manipulation
-- Creation: `this.telInput.wrap($("<div>", {` on line 233
-  - Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)
-- Insertion: `insertBefore(this.telInput)` on line 239
+- ~~Creation: `this.telInput.wrap($("<div>", {` on line 233~~
+  - ~~Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)~~
+- ~~Insertion: `insertBefore(this.telInput)` on line 239~~
 - Removal: `container.before(this.telInput).remove()` on line 1102
 - Access/modify properties: `telInput.prop("disabled")` on line 391
 - Access/modify attributes: - `telInput.attr("autocomplete", "off")` on line 223
