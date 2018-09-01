@@ -14,13 +14,6 @@ In order to make this project feasible, we will only support the latest version 
 ## To do
 Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)  
 
-### Plugin stuff: initialisation, public methods
-- `$.fn[pluginName] = function(options) {` on line 1197
-- `$.data(this, "plugin_" + pluginName, instance);` on line 1212
-- `getNumber: function(format) {` on line 1116
-
-Instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to, along with the initialisation options - see proof-of-concept codepen - link above.
-
 ### Selectors/Filters
 - ~~`$(window)` on line 49~~  
 - `this.countryList.children(".country")` on line 277  
@@ -44,6 +37,7 @@ Research if jQuery provides fixes for browser bugs for these?
 - Add/remove classes: `$("body").addClass("iti-mobile")` on line 90 
   - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be (in this case, we can just append " iti-mobile")  
   - TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.  
+- Manipulating multiple elements at once e.g. `this.countryListItems.removeClass("highlight")` and other examples with `this.countryListItems` - consider how best to handle these.
 
 ### Event listening (with namespacing) inc .on() and .off()
 - `label.on("click" + this.ns, function(e) {` on line 375   
@@ -66,6 +60,13 @@ Just copy these from jQuery/Underscore source if need be?
 - ~~$.trim~~
 - $.ajax
   - See proposed solution below
+
+### Plugin stuff: initialisation, public methods (do this last)
+- `$.fn[pluginName] = function(options) {` on line 1197
+- `$.data(this, "plugin_" + pluginName, instance);` on line 1212
+- `getNumber: function(format) {` on line 1116
+
+Instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to, along with the initialisation options - see proof-of-concept codepen - link above.
 
 
 ## Notes
