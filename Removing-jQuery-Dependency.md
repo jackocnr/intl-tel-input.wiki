@@ -17,7 +17,7 @@ Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)
 ### Selectors/Filters
 - ~~`$(window)` on line 49~~  
 - `this.countryList.children(".country")` on line 277  
-- `this.selectedFlagInner.parent();` on line 386  
+- Many many more... 
 
 Native solutions
 - Find by selector: [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll) (IE9+)
@@ -40,9 +40,9 @@ Research if jQuery provides fixes for browser bugs for these?
 - Manipulating multiple elements at once e.g. `this.countryListItems.removeClass("highlight")` and other examples with `this.countryListItems` - consider how best to handle these.
 
 ### Event listening (with namespacing) inc .on() and .off()
-- `label.on("click" + this.ns, function(e) {` on line 375   
-- `that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534
-- `this.telInput.on("blur" + this.ns, function() {` on line 552
+- ~~`label.on("click" + this.ns, function(e) {` on line 375~~ 
+- ~~`that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534~~
+- ~~`this.telInput.on("blur" + this.ns, function() {` on line 552~~
 
 Note: don't need namespacing with pure JS - just use `addEventListener`, and keep a reference to the handler function and then pass that reference to `removeEventListener` and it will only remove that listener.
 
