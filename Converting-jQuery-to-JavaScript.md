@@ -12,6 +12,7 @@
 - $elem.on(eventName, handler) => elem.addEventListener(eventName, handler)
   - Note: 3rd arg of `false` (for `useCapture`) not needed as not supporting IE8 - see [addEventListener docs](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener#Browser_compatibility)
 - $elem.off(eventName) => elem.removeEventListener(eventName, handler) // note you must keep a ref to handler for this
+- Key event listeners: use `e.key === "+"` instead of `e.which === 43`
 
 __To defer event handling to some ancestor__
 
