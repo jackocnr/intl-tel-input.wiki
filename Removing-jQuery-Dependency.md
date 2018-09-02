@@ -12,7 +12,7 @@ In order to make this project feasible, we will only support the latest version 
   - So we should not worry about these as they are now obsolete
 
 ## To do
-- [x] Convert `_generateMarkup` and `_appendListItems` to pure JS
+- [x] Convert markup generation to pure JS (`_generateMarkup` and `_appendListItems`)
 - [x] Convert event handling to pure JS (`_initListeners`, `_bindDropdownListeners`, and their counterparts)
 - [ ] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
 - [ ] Replace `utilsScript` option with `fetchUtils` - see notes below
