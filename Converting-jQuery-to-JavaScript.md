@@ -9,7 +9,8 @@
 
 ### Event Listeners
 
-- $elem.on(eventName, handler) => elem.addEventListener(eventName, handler, false)
+- $elem.on(eventName, handler) => elem.addEventListener(eventName, handler)
+  - Note: 3rd arg of `false` (for `useCapture`) not needed as not supporting IE8 - see [addEventListener docs](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener#Browser_compatibility)
 - $elem.off(eventName) => elem.removeEventListener(eventName, handler) // note you must keep a ref to handler for this
 
 __To defer event handling to some ancestor__
@@ -32,6 +33,7 @@ __To defer event handling to some ancestor__
 - $elem.removeClass(c) => elem.classList.remove(c)
 - $elem.toggleClass(c) => elem.classList.toggle(c)
 - $elem.hasClass(c) => elem.classList.contains(c)
+- $elem.attr('class') = 'some classes' => elem.className = 'some classes'
 
 ### Utils
 
