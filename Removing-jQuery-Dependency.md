@@ -14,7 +14,7 @@ In order to make this project feasible, we will only support the latest version 
 ## To do
 - [x] Convert markup generation to pure JS (`_generateMarkup` and `_appendListItems`)
 - [x] Convert event handling to pure JS (`_initListeners`, `_bindDropdownListeners`, and their counterparts)
-- [ ] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
+- [x] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
 - [ ] Replace `utilsScript` option with `fetchUtils` - see notes below
 - [ ] Replace plugin init code with pure JS - see proof-of-concept codepen
 - [ ] Remove jQuery from page and fix any remaining issues
