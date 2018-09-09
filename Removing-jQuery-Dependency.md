@@ -16,19 +16,9 @@ In order to make this project feasible, we will only support the latest version 
 - [x] Convert event handling to pure JS (`_initListeners`, `_bindDropdownListeners`, and their counterparts)
 - [x] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
 - [x] Replace plugin init code with pure JS - see proof-of-concept codepen
-- [ ] Replace `utilsScript` option with `fetchUtils` - see notes below (also convert deferred objects)
+- [ ] Replace `utilsScript` option with `fetchUtils` - see notes below
 - [ ] Remove jQuery from page and do some cross browser testing
 - [ ] Update readme and do a major release
-
-## Ideas
-Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)  
-
-### Deferred objects/promises
-- `new $.Deferred()` on line 100  
-- `return $.when.apply(null, deferreds);` on line 1216  
-
-Should be replaced by ES6 Promises (if available - so if you want this functionality you have to add the polyfill).
-
 
 ## Notes
 
