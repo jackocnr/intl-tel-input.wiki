@@ -15,66 +15,19 @@ In order to make this project feasible, we will only support the latest version 
 - [x] Convert markup generation to pure JS (`_generateMarkup` and `_appendListItems`)
 - [x] Convert event handling to pure JS (`_initListeners`, `_bindDropdownListeners`, and their counterparts)
 - [x] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
-- [ ] Replace `utilsScript` option with `fetchUtils` - see notes below
-- [ ] Replace plugin init code with pure JS - see proof-of-concept codepen
-- [ ] Remove jQuery from page and fix any remaining issues
+- [x] Replace plugin init code with pure JS - see proof-of-concept codepen
+- [ ] Replace `utilsScript` option with `fetchUtils` - see notes below (also convert deferred objects)
+- [ ] Remove jQuery from page and do some cross browser testing
+- [ ] Update readme and do a major release
 
 ## Ideas
 Note: Line numbers are from src/js/intlTelInput.js (probably out of date now)  
-
-### Selectors/Filters
-- ~~`$(window)` on line 49~~  
-- `this.countryList.children(".country")` on line 277  
-- Many many more... 
-
-Native solutions
-- Find by selector: [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll) (IE9+)
-  - Also works for `.find()`
-- Children: [ParentNode.children](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode/children)
-- Parent: [Node.parentNode](https://developer.mozilla.org/en-US/docs/Web/API/Node/parentNode)
-
-Research if jQuery provides fixes for browser bugs for these?
-
-### Element manipulation
-- ~~Creation: `this.telInput.wrap($("<div>", {` on line 233~~
-  - ~~Use [document.createElement](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)~~
-- ~~Insertion: `insertBefore(this.telInput)` on line 239~~
-- Removal: `container.before(this.telInput).remove()` on line 1102
-- Access/modify properties: `telInput.prop("disabled")` on line 391
-- Access/modify attributes: - `telInput.attr("autocomplete", "off")` on line 223
-- Add/remove classes: `$("body").addClass("iti-mobile")` on line 90 
-  - Just use [native className property](https://developer.mozilla.org/en-US/docs/Web/API/Element/className), and split on string and loop over if need be (in this case, we can just append " iti-mobile")  
-  - TODO: go through instances of class manipulation and see if many could be replaced by simply resetting the className property. Setting "up" or "down" on the arrow is a good example.  
-- Manipulating multiple elements at once e.g. `this.countryListItems.removeClass("highlight")` and other examples with `this.countryListItems` - consider how best to handle these.
-
-### Event listening (with namespacing) inc .on() and .off()
-- ~~`label.on("click" + this.ns, function(e) {` on line 375~~ 
-- ~~`that.telInput.one("keypress.plus" + that.ns, function(e) {` on line 534~~
-- ~~`this.telInput.on("blur" + this.ns, function() {` on line 552~~
-
-Note: don't need namespacing with pure JS - just use `addEventListener`, and keep a reference to the handler function and then pass that reference to `removeEventListener` and it will only remove that listener.
 
 ### Deferred objects/promises
 - `new $.Deferred()` on line 100  
 - `return $.when.apply(null, deferreds);` on line 1216  
 
-Should be replaced by ES6 Promises.
-
-### Utilities
-Just copy these from jQuery/Underscore source if need be?
-- ~~$.inArray~~
-- ~~$.extend (shallow extend)~~
-- ~~$.isNumeric~~
-- ~~$.trim~~
-- $.ajax
-  - See proposed solution below
-
-### Plugin stuff: initialisation, public methods (do this last)
-- `$.fn[pluginName] = function(options) {` on line 1197
-- `$.data(this, "plugin_" + pluginName, instance);` on line 1212
-- `getNumber: function(format) {` on line 1116
-
-Instead of this we just expose a function that creates a new instance, like [Moment.js](http://momentjs.com/), and pass in the input element to attach it to, along with the initialisation options - see proof-of-concept codepen - link above.
+Should be replaced by ES6 Promises (if available - so if you want this functionality you have to add the polyfill).
 
 
 ## Notes
