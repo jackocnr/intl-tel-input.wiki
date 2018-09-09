@@ -6,7 +6,7 @@ In order to make this project feasible, we will only support the latest version 
 - [Converting jQuery to JavaScript](https://github.com/jackocnr/intl-tel-input/wiki/Converting-jQuery-to-JavaScript) - wiki page with notes from creating the proof-of-concept
 - [jQuery master source](https://github.com/jquery/jquery/tree/master/src)
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
-- [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#).  
+- [jQuery's browser bug workarounds](https://docs.google.com/document/d/1LPaPA30bLUB_publLIMF0RlhdnPx_ePXm7oW02iiT6o/edit#)  
 - [jQuery Annotated Source](http://robflaherty.github.io/jquery-annotated-source/) (v1.6)
 - [Microsoft drop support for IE8, 9 and 10](https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support)
   - So we should not worry about these as they are now obsolete
