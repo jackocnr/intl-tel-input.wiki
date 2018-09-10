@@ -12,11 +12,12 @@ In order to make this project feasible, we will only support the latest version 
   - So we should not worry about these as they are now obsolete
 
 ## To do
-- [x] Convert markup generation to pure JS (`_generateMarkup` and `_appendListItems`)
-- [x] Convert event handling to pure JS (`_initListeners`, `_bindDropdownListeners`, and their counterparts)
-- [x] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
-- [x] Replace plugin init code with pure JS - see proof-of-concept codepen
+- [x] Convert markup generation to pure JS
+- [x] Convert event handling to pure JS
+- [x] Convert instance props to pure JS node objects
+- [x] Replace plugin init code with pure JS
 - [x] Change `loadUtils` method to just inject a script element
+- [x] Replace jQuery deferred objects with ES6 Promise objects, if available
 - [x] Remove jQuery from demo, examples and package files
 - [x] Update readme
 - [ ] Do loads of cross browser testing of all features
