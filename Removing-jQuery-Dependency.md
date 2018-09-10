@@ -17,5 +17,6 @@ In order to make this project feasible, we will only support the latest version 
 - [x] Convert instance props to pure JS node objects (`this.telInput`, `this.countryListItems` etc)
 - [x] Replace plugin init code with pure JS - see proof-of-concept codepen
 - [x] Change `loadUtils` method to just inject a script element
-- [ ] Remove jQuery from page and do some cross browser testing of all features
-- [ ] Update readme and do a major release
+- [x] Remove jQuery from demo, examples and package files
+- [x] Update readme
+- [ ] Do loads of cross browser testing of all features
