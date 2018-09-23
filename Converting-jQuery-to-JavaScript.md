@@ -6,6 +6,13 @@
 - $elem.find(selector) => elem.querySelector(selector)
 - $elem.parent() => elem.parentNode
 - $elem.closest('.country') => elem.closest('.country')
+- $input.closest('form') => input.form
+- siblings: $el.prev() and $el.next() => el.previousElementSibling and el.nextElementSibling
+
+### Input values: getting and setting
+
+- $input.val() => input.value
+- $input.val("hello") => input.value = "hello"
 
 ### Event Listeners
 
@@ -29,6 +36,10 @@ __To defer event handling to some ancestor__
     }
     ancestorElem.addEventListener(eventName, handler, false)
 
+### Event handlers
+
+- key events: (e.which === 45) => (e.key === "Tab") - [docs](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key/Key_Values)
+
 ### Class manipulation
 
 - $elem.addClass(c) => elem.classList.add(c)
@@ -36,6 +47,15 @@ __To defer event handling to some ancestor__
 - $elem.toggleClass(c) => elem.classList.toggle(c)
 - $elem.hasClass(c) => elem.classList.contains(c)
 - $elem.attr('class') = 'some classes' => elem.className = 'some classes'
+
+### Styling
+
+- $el.css({ top: "10px" }) => el.style.top = "10px"
+
+### Scroll position
+
+- $el.scrollTop() => el.scrollTop
+- $el.scrollTop(10) => el.scrollTop = 10
 
 ### Utils
 
@@ -71,3 +91,8 @@ __To append a HTML string:__
 
 - $elem.attr("placeholder") => elem.getAttribute("placeholder")
 - $elem.attr("placeholder", p) => elem.setAttribute("placeholder", p)
+
+### Properties
+
+- $el.props("disabled") => el.disabled
+- $el.props("readonly") => el.readOnly
