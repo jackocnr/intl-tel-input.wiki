@@ -20,4 +20,4 @@ In order to make this project feasible, we will only support the latest version 
 - [x] Replace jQuery deferred objects with ES6 Promise objects, if available
 - [x] Remove jQuery from demo, examples and package files
 - [x] Update readme
-- [ ] Do loads of cross browser testing of all features
+- [x] Do loads of cross browser testing of all features
