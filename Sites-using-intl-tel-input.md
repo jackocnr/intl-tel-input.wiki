@@ -11,6 +11,8 @@
   - Plugin appears on the homepage
 
 **Older versions**  
+- [ebay](https://www.ebay.com/)
+  - Plugin appears on the "Provide delivery address" page
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
   - Plugin appears in the share project popup, under the SMS tab (requires login)
 
