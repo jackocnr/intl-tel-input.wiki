@@ -12,7 +12,7 @@
 
 **Older versions**  
 - [eBay](https://www.ebay.com/)
-  - Plugin appears on the "Provide delivery address" page
+  - Plugin appears on the Edit Phone Number page
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
   - Plugin appears in the share project popup, under the SMS tab (requires login)
 
