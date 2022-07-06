@@ -12,9 +12,8 @@
 - [Microsoft Edge Tips](https://microsoftedgetips.microsoft.com)
   - Plugin appears on the homepage
 
-**Older versions**  
+**Previous users**  
 - [Invision](https://projects.invisionapp.com/d/main#/projects)
-  - Plugin appears in the share project popup, under the SMS tab (requires login)
 
 **Resources**
 - [PublicWWW](https://publicwww.com/websites/intltelinput/)
