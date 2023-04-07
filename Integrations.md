@@ -2,6 +2,7 @@ Here is a list of integrations I have found. I am not affiliated with any of the
 
 ### Wordpress
 - [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/)
+- [Ninja Forms plugin](https://wordpress.org/plugins/smart-phone-addon-for-ninja-forms/)
 
 ### Drupal
 - [Webform (Drupal 8)](https://www.drupal.org/project/webform)
