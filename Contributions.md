@@ -1,4 +1,4 @@
-| ____Date_____ | Contribution | ____User____ |
+| ____Date____ | Contribution | ____User____ |
 | :----: | :----------- | :----: |
 | Oct 15, 2015 | Coded `excludeCountries` and `dropdownContainer` options | [Casey Holzer](https://github.com/caseyjhol)
 | Sep 14, 2015 | Coded CommonJS support | [Callum Macrae](https://github.com/callumacrae)
@@ -10,7 +10,7 @@
 | Sep 21, 2014 | Implemented the initial code to support to `maxlength` attribute and suggested `getNumber` public method | [T. Adam Price](https://github.com/tadarice)
 | Aug 22, 2014 | Suggested `getNumberType` public method | [Albert van 't Hart](https://github.com/avthart)
 | Jul 23, 2014 | Suggested support for countries with multiple dial codes | [pierre-vigier](https://github.com/pierre-vigier)
-| ??? | Suggested full type-to-search in dropdown | [Theo Ohene](http://www.theoohene.com)
+| Jun, 2014 | Suggested full type-to-search in dropdown | [Theo Ohene](http://www.theoohene.com)
 | Jun 29, 2014 | Suggested `responsiveDropdown` option [now removed] | [Muhammad Saleh](https://github.com/muhammad-saleh)
 | Apr 8, 2014 | Suggested `destroy` public method | [Andreas Cederström](https://github.com/andriijas)
 | Mar 1, 2014 | Suggested automatic placeholders and `nationalMode` option | [Adrian Siminiceanu](https://github.com/asiminiceanu)
@@ -22,6 +22,8 @@
 | Oct 31, 2013 | Suggested `getCountryData` and `setCountryData` [the setter is now removed] static methods, and inspired localised country names | [Christian Walde](https://github.com/wchristian)
 | Oct 12, 2013 | Initial code for `onlyCountries` option | [Eumir Gaspar](https://github.com/corroded)
 | Jun 14, 2013 | Suggested `selectCountry` public method [now `setCountry`] | [James Sanderson](https://github.com/zofrex)
+
+View the full list of code contributors [here](https://github.com/jackocnr/intl-tel-input/graphs/contributors).
 
 Special thanks to [Léo Galley](https://github.com/kirkas) for all of his great help figuring out problems, finding elegant CSS and JavaScript solutions, and his general advice and support throughout the lifespan of this project.
 
