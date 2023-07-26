@@ -37,10 +37,18 @@ switch (validationError) {
   ...
 }
 ```
+
 **isValidNumber(number, countryCode)**  
-Return a boolean for if the given number is valid.
+Return a boolean for if the given number is valid. This is a very accurate validation check (with specific rules for each dial code etc). Note that these valid number rules change each month for various countries around the world, so you need to be careful to keep the plugin up-to-date else you will start rejecting valid numbers. Alternatively, see `isPossibleNumber` below.
 ```js
 var isValidNumber = intlTelInputUtils.isValidNumber("07733123455555555", "gb");
+// false
+```
+
+**isPossibleNumber(number, countryCode)**  
+Return a boolean for if the given number is possible. This is a much simpler form of validation that only checks the length of the number but should be sufficient for most use cases. This approach to validation is much more future-proof as countries change their phone number lengths very rarely.
+```js
+var isPossibleNumber = intlTelInputUtils.isPossibleNumber("07733123455555555", "gb");
 // false
 ```
 
