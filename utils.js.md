@@ -46,7 +46,7 @@ var isValidNumber = intlTelInputUtils.isValidNumber("07733123455555555", "gb");
 ```
 
 **isPossibleNumber(number, countryCode)**  
-Return a boolean for if the given number is possible. This is a much simpler form of validation that only checks the length of the number but should be sufficient for most use cases. This approach to validation is much more future-proof as countries change their phone number lengths very rarely.
+Return a boolean for if the given number is possible. This is a much simpler form of validation that only checks the length of the number but should be sufficient for most use cases. This approach to validation is much more future-proof as countries very rarely change the length of their phone numbers.
 ```js
 var isPossibleNumber = intlTelInputUtils.isPossibleNumber("07733123455555555", "gb");
 // false
