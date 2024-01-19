@@ -7,3 +7,6 @@ Here is a list of integrations I have found. I am not affiliated with any of the
 ### Drupal
 - [Webform](https://www.drupal.org/project/webform)
 - [International Phone module](https://www.drupal.org/project/phone_international)
+
+### Other
+- [Formidable Elements](https://github.com/lekoala/formidable-elements)
