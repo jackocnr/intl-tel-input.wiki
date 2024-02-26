@@ -28,6 +28,10 @@ An object containing all of the [initialisation options](https://github.com/jack
 Type: `String`  
 The class name to apply to the input.
 
+**placeholder**  
+Type: `String`  
+The placeholder to apply to the input.
+
 **disabled**  
 Type: `Boolean`  
 The disabled property for the input.
