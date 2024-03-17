@@ -20,6 +20,10 @@ A handler to be called when the number validity changes e.g. to true/false. It w
 Type: `Function`  
 A handler to be called when the number validation error changes. It will be passed the new error code (or `null`).
 
+**usePreciseValidation**  
+Type: `Boolean`, Default: `false`  
+By default we use `isValidNumber` for validation, but if you'd rather use `isValidNumberPrecise` you can set this to `true`.
+
 **initOptions**  
 Type: `Object`  
 An object containing all of the [initialisation options](https://github.com/jackocnr/intl-tel-input?tab=readme-ov-file#initialisation-options) to pass to the plugin. You can use these exactly the same as when using the plugin with pure JavaScript.
