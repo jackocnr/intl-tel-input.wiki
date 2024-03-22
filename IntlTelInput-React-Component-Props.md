@@ -1,8 +1,4 @@
-Here's a list of all of the current props you can pass to the new IntlTelInput react component.
-
-**initialValue**  
-Type: `String`  
-The initial value to put in the input. This will get auto-formatted on init (according to `formatOnDisplay` option). IntlTelInput is an uncontrolled input, so ignores any changes to this value.
+Here's a list of all of the current props you can pass to the IntlTelInput react component.
 
 **onChangeNumber**  
 Type: `Function`  
@@ -28,22 +24,6 @@ By default we use `isValidNumber` for validation, but if you'd rather use `isVal
 Type: `Object`  
 An object containing all of the [initialisation options](https://github.com/jackocnr/intl-tel-input?tab=readme-ov-file#initialisation-options) to pass to the plugin. You can use these exactly the same as when using the plugin with pure JavaScript.
 
-**className**  
-Type: `String`  
-The class name to apply to the input.
-
-**placeholder**  
-Type: `String`  
-The placeholder to apply to the input.
-
-**disabled**  
-Type: `Boolean`  
-The disabled property for the input.
-
-**onFocus**  
-Type: `Function`  
-A handler to be called when the input is focused.
-
-**onBlur**  
-Type: `Function`  
-A handler to be called when the input is blurred.
+**inputProps**  
+Type: `Object`  
+The props to pass to the input element e.g. `defaultValue`, `className`, `placeholder`, `required`, `disabled`, `onBlur` etc.
