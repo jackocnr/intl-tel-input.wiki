@@ -1,5 +1,9 @@
 Here's a list of all of the current props you can pass to the IntlTelInput react component.
 
+**initialValue**  
+Type: `String`
+The initial value to put in the input. This will get auto-formatted on init (according to `formatOnDisplay` initialisation option). IntlTelInput is an uncontrolled input, and so will ignore any changes to this value.
+
 **onChangeNumber**  
 Type: `Function`  
 A handler to be called when the number changes. It will be passed the new number.
